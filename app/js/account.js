@@ -87,13 +87,14 @@
     return email || null;
   }
 
-  // 登録メールから来た人の本人確認メールを送ってもらう。
+  // 登録メールから来た人をサーバーに控える（あとで番号ログインできるように）。
+  // 2026-12-05: この時点では確認メールを送らない（mail:false）。
   // 登録の有無にかかわらず同じ返事（true）にする。失敗しても呼び出し側は詰まらせない
   function claim(email, src) {
     return fetch(FN + '/claim', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ email: String(email || '').trim().toLowerCase(), src: src || null })
+      body: JSON.stringify({ email: String(email || '').trim().toLowerCase(), src: src || null, mail: false })
     }).then(function () { return true; }).catch(function () { return true; });
   }
 

@@ -1023,8 +1023,7 @@
   var claimEmail = UR_ACCOUNT.handleClaimFragment();
   if (claimEmail) {
     UR_ACCOUNT.claim(claimEmail, localStorage.getItem('ur_src'));
-    showClaimSent();
-    return;
+    try { localStorage.setItem('ur_registered', '1'); } catch (e) { }
   }
 
   // 未登録・未ログインの直アクセスだけLPへ送る。
@@ -1036,7 +1035,11 @@
   var isLegacyUser = !!prof;
   // 2026-09-22: LPへ飛ばすのをやめ、ログイン画面を出す（登録済みの人がホーム画面のアプリや
   // 機種変更でLPに戻され、行き場をなくしていたため）。はじめての人向けにLPへのリンクは画面に置く
-  if (!UR_ACCOUNT.isLoggedIn() && !justLoggedIn && !isLegacyUser) {
+  // 2026-12-05: 登録メールのリンクから来た端末は、2通目の確認メールや番号なしでそのまま使える
+  // （ログイン状態は作らない。有料の権限や機種変更時は、これまでどおり番号でログイン）
+  var isRegistered = false;
+  try { isRegistered = localStorage.getItem('ur_registered') === '1'; } catch (e) { }
+  if (!UR_ACCOUNT.isLoggedIn() && !justLoggedIn && !isLegacyUser && !isRegistered) {
     show('view-gate');
     return;
   }
@@ -1055,10 +1058,6 @@
     }
   } else {
     show('view-welcome');
-  }
-
-  function showClaimSent() {
-    show('view-claim');
   }
 
   // サーバーに「いまBASICか」を聞き直し、表示が変わるときだけ描き直す。
