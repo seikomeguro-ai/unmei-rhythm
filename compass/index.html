@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fortune Compass｜あなたの弱点は、幸せの最短切符でした。目黒せいこ</title>
+<meta name="description" content="5つの星から読む、あなたの強みと弱点、これからの12か月の流れを一冊に。目黒せいこの気学の読み方で、お一人ずつお作りします。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Herr+Von+Muellerhoff&family=Alex+Brush&family=Pinyon+Script&family=Italiana&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Shippori+Mincho+B1:wght@400;500;600&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ffffff;--soft:#FBFAF8;--beige:#EFE7DC;--blue:#EDF1F2;--dark:#474C66;
+  --text:#4E4E4E;--strong:#474C66;--muted:#7b7b7b;--script-c:#859499;--wm:rgba(233,215,210,.75);
+  --line:#e6dfd5;--gold:#c8b08a;--accent:#474C66;--on-accent:#ffffff;
+  --on-dark:#ffffff;--on-dark-script:#c9d3d7;--on-dark-muted:#cfd3dd;--quote-bg:#FBFAF8;
+  --hd-bg:rgba(255,255,255,.92);--hero-bg:#FBFAF8;--hero-h:#474C66;--hero-text:#4E4E4E;
+  --hero-pos:28% 45%;--hero-cols:58% 42%;--wide-pos:30% 35%;
+  --closing-veil:linear-gradient(180deg,rgba(71,76,102,.30),rgba(71,76,102,.78));
+  --mincho:"Shippori Mincho B1","Yu Mincho",serif;
+  --script:"Alex Brush","Pinyon Script",cursive;
+  --serif-en:"Italiana","Cormorant Garamond",Georgia,serif;
+  --sans:"Nunito","Hiragino Kaku Gothic ProN",sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--text);font-family:var(--mincho);font-size:17px;line-height:2.1;letter-spacing:.06em;-webkit-font-smoothing:antialiased;overflow-x:hidden;word-break:auto-phrase;line-break:strict}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+.ku{display:inline-block}
+.pending{display:inline-block;font-family:var(--sans);font-size:14px;line-height:1.7;letter-spacing:.02em;color:#7a5b1e;background:#fbf3df;border:1px dashed #d9bf86;border-radius:6px;padding:3px 10px;margin:4px 0}
+
+/* header */
+.hd{position:fixed;inset:0 0 auto;z-index:50;height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;background:var(--hd-bg);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hd .logo img{height:38px;width:auto}
+.hd nav{display:none}
+.hd .hd-cta{font-family:var(--sans);font-size:14px;letter-spacing:.1em;padding:9px 18px;border-radius:2px;background:var(--accent);color:var(--on-accent)}
+@media(min-width:1024px){.hd{height:72px;padding:0 40px}.hd .logo img{height:44px}.hd nav{display:flex;gap:28px;font-size:14px;letter-spacing:.12em}.hd nav a:hover{opacity:.6}}
+
+/* layout */
+main{padding-top:64px}
+.sec{position:relative;padding:88px 22px;overflow:hidden}
+.in{max-width:1080px;margin:0 auto;position:relative;z-index:1}
+.narrow{max-width:680px;margin:0 auto}
+.bg-white{background:var(--bg)}.bg-soft{background:var(--soft)}.bg-beige{background:var(--beige)}.bg-blue{background:var(--blue)}
+.bg-dark{background:#eef0f4;color:var(--text)}
+.script{font-family:var(--script);color:var(--script-c);font-size:clamp(40px,10vw,64px);line-height:1;font-weight:400}
+.bg-dark .script{color:var(--on-dark-script)}
+.label{font-family:var(--serif-en);font-size:14px;letter-spacing:.35em;color:var(--script-c);text-transform:uppercase}
+h1,h2,h3{font-weight:500;letter-spacing:.08em}
+h2{font-size:clamp(25px,6.4vw,38px);line-height:1.7;margin-top:14px}
+.center{text-align:center}
+.p{margin-top:22px}
+.p strong{font-weight:600;color:var(--strong)}
+.bg-dark .p strong{color:var(--on-dark)}
+.watermark{position:absolute;z-index:0;font-family:var(--script);font-size:clamp(110px,26vw,230px);line-height:1;color:var(--wm);white-space:nowrap;pointer-events:none;user-select:none}
+.wm-tr{top:20px;right:-30px}.wm-tl{top:10px;left:-20px}.wm-bl{bottom:-10px;left:-20px}
+.big{font-size:clamp(21px,5.4vw,28px);line-height:1.9;letter-spacing:.08em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:60px;padding:16px 42px;background:var(--accent);color:var(--on-accent);font-family:var(--sans);font-size:17px;font-weight:600;letter-spacing:.14em;border-radius:2px;transition:opacity .2s}
+.btn::after{content:"→";font-weight:400}
+.btn:hover{opacity:.85}
+.btn-wrap{margin-top:40px;text-align:center}
+.btn-note{margin-top:12px;font-family:var(--sans);font-size:14px;color:var(--muted);letter-spacing:.06em}
+
+/* hero */
+.hero{position:relative;background:var(--hero-bg)}
+.hero-img{width:100%;height:62vh;min-height:380px;object-fit:cover;object-position:var(--hero-pos)}
+.hero-copy{padding:40px 22px 64px;position:relative}
+.hero .script{font-size:clamp(38px,10vw,62px)}
+.hero h1{margin-top:14px;font-size:clamp(28px,7.4vw,50px);line-height:1.6;color:var(--hero-h)}
+.hero .ans{margin-top:22px;font-size:clamp(18px,4.8vw,22px);line-height:2;color:var(--hero-text)}
+.hero .ans b{font-weight:600;color:var(--hero-h);border-bottom:1px solid var(--gold)}
+.hero .punch{margin-top:10px;font-size:clamp(20px,5.4vw,26px);font-weight:600;color:var(--hero-h);letter-spacing:.12em}
+.hero .name{margin-top:28px;padding-top:22px;border-top:1px solid var(--line)}
+.hero .name .jp{font-size:clamp(22px,6vw,30px);letter-spacing:.2em;color:var(--hero-h)}
+.hero .name p{margin-top:8px;font-size:16px;line-height:2;color:var(--hero-text)}
+@media(min-width:1024px){
+  .hero{display:grid;grid-template-columns:var(--hero-cols);min-height:calc(100vh - 72px)}
+  .hero-img{height:100%;min-height:0}
+  .hero-copy{align-self:center;padding:72px 64px}
+  .hero.photo-right .hero-img{order:2}
+}
+
+/* split (photo + text) */
+.split{display:grid;gap:40px;align-items:center}
+.split .ph img{width:100%;height:auto;object-fit:cover}
+.split .ph.tall img{aspect-ratio:3/4}
+@media(min-width:900px){.split{grid-template-columns:1fr 1fr;gap:72px}.split.rev .ph{order:2}.split.wide{grid-template-columns:5fr 6fr}}
+
+/* worry */
+.readers{display:grid;gap:14px;margin-top:34px}
+.reader{background:var(--bg);border:1px solid var(--line);padding:22px 24px;font-size:18px;line-height:2}
+@media(min-width:768px){.readers{grid-template-columns:1fr 1fr}}
+.worry{list-style:none;margin-top:30px}
+.worry li{position:relative;padding:20px 0 20px 34px;border-bottom:1px solid var(--line);font-size:17.5px;line-height:2}
+.worry li::before{content:"";position:absolute;left:2px;top:30px;width:14px;height:14px;border:1px solid var(--gold)}
+.worry li::after{content:"";position:absolute;left:6px;top:31px;width:6px;height:10px;border-right:1.5px solid var(--strong);border-bottom:1.5px solid var(--strong);transform:rotate(40deg)}
+
+/* inner voice lines */
+.murmur{margin:30px auto;padding:22px 0;border-top:1px solid var(--line-dark);border-bottom:1px solid var(--line-dark);max-width:520px}
+.murmur p{font-size:clamp(18px,4.8vw,21px);line-height:2.2;opacity:.85}
+
+/* quote */
+.quote{margin:40px auto;max-width:640px;text-align:left;padding:30px 28px;background:var(--quote-bg);border-left:2px solid var(--gold)}
+.quote blockquote{font-size:clamp(18px,4.8vw,21px);line-height:2}
+.quote figcaption{margin-top:12px;font-family:var(--sans);font-size:14px;line-height:1.9;letter-spacing:.06em;color:var(--muted)}
+.bg-dark .quote{background:rgba(255,255,255,.06)}
+.bg-dark .quote figcaption{color:var(--on-dark-muted)}
+
+/* two pillars */
+.pillars{display:grid;gap:1px;background:var(--line);margin:36px auto 0;max-width:760px;border:1px solid var(--line)}
+.pillar{background:var(--bg);padding:30px 26px;text-align:center}
+.pillar .en{font-family:var(--serif-en);font-style:italic;font-size:26px;color:var(--script-c);letter-spacing:.1em}
+.pillar p{margin-top:6px;font-size:19px;line-height:1.9}
+@media(min-width:768px){.pillars{grid-template-columns:1fr 1fr}}
+.objection{margin:44px auto 0;max-width:720px;padding:34px 28px;background:var(--bg);text-align:center}
+.objection .q{font-size:clamp(19px,5vw,23px);font-weight:600;color:var(--strong)}
+.core{margin-top:24px;font-size:clamp(22px,6vw,32px);font-weight:600;letter-spacing:.14em;color:var(--strong)}
+.bg-dark .core{color:var(--on-dark)}
+
+/* future */
+.future{list-style:none;margin-top:36px;display:grid;gap:18px}
+.future li{display:grid;grid-template-columns:58px 1fr;gap:6px 14px;align-items:baseline;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.future .no{font-family:var(--serif-en);font-size:34px;font-weight:300;color:var(--script-c);line-height:1}
+.future h3{font-size:19px;line-height:1.8}
+.future p{grid-column:2;font-size:16px;line-height:1.95;color:var(--muted)}
+
+/* steps */
+.steps{display:grid;gap:14px;margin-top:40px;counter-reset:s}
+.step{background:var(--bg);padding:26px 24px;border-top:1px solid var(--gold)}
+.step .en{font-family:var(--script);font-size:40px;line-height:1;color:var(--script-c)}
+.step h3{display:inline-block;margin-left:10px;font-size:22px}
+.step p{margin-top:10px;font-size:16.5px;line-height:2;color:var(--muted)}
+@media(min-width:1024px){.steps{grid-template-columns:repeat(5,1fr)}.step{padding:28px 18px}.step .en{display:block;font-size:34px}.step h3{display:block;margin:6px 0 0}}
+
+/* have */
+.have{display:grid;gap:18px;margin-top:36px}
+.have .item{padding:28px 26px;background:var(--bg);border:1px solid var(--line)}
+.have .num{font-family:var(--serif-en);font-style:italic;font-size:18px;letter-spacing:.2em;color:var(--script-c)}
+.have h3{margin-top:6px;font-size:20px;line-height:1.8}
+.have p{margin-top:10px;font-size:16.5px;line-height:2;color:var(--muted)}
+@media(min-width:768px){.have{grid-template-columns:1fr 1fr}}
+.cal{margin-top:40px;text-align:center;font-size:clamp(20px,5.4vw,27px);letter-spacing:.1em;color:var(--strong)}
+
+/* voices */
+.voice-group{margin:56px 0 18px;font-size:clamp(19px,5vw,23px);text-align:center;letter-spacing:.12em}
+.voices{display:grid;gap:18px}
+.voice{background:var(--bg);padding:28px 26px;border:1px solid var(--line)}
+.voice .who{font-family:var(--serif-en);font-size:24px;font-weight:500;letter-spacing:.08em;color:var(--strong)}
+.voice .who span{display:block;font-family:var(--sans);font-size:14px;letter-spacing:.06em;color:var(--muted);margin-top:2px}
+.voice .before{margin-top:12px;font-size:16px;line-height:2;color:var(--muted)}
+.voice blockquote{margin-top:14px;padding-top:14px;border-top:1px solid var(--line);font-size:18px;line-height:2}
+.voice .src{margin-top:6px;font-family:var(--sans);font-size:14px;color:var(--muted)}
+@media(min-width:768px){.voices{grid-template-columns:1fr 1fr}}
+@media(min-width:1100px){.voices{grid-template-columns:1fr 1fr 1fr}}
+.video-slots{display:grid;gap:28px;max-width:1120px;margin:36px auto 8px}
+@media(min-width:1024px){.video-slots{grid-template-columns:1fr 1fr}.video-slots>.video-slot:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 14px)}}
+.video-slot{margin:0}
+.video-slot video{display:block;width:100%;aspect-ratio:16/9;height:auto;background:var(--soft);border:1px solid var(--line)}
+.video-cap{margin-top:10px;font-family:var(--sans);font-size:14px;line-height:1.8;letter-spacing:.06em;color:var(--muted);text-align:center}
+.video-sum{margin:8px auto 0;max-width:34em;font-size:14px;line-height:1.9;color:var(--muted);text-align:left}
+.disclaimer{margin-top:26px;text-align:center;font-family:var(--sans);font-size:14px;color:var(--muted)}
+
+/* community */
+.community .ph img{aspect-ratio:4/5;object-fit:cover}
+
+/* map */
+.map{margin-top:36px;border-top:1px solid var(--line)}
+.map .row{display:grid;grid-template-columns:88px 1fr;gap:4px 18px;padding:20px 0;border-bottom:1px solid var(--line)}
+.map .m{font-family:var(--serif-en);font-size:15px;letter-spacing:.2em;color:var(--script-c);padding-top:4px}
+.map h3{font-size:19px;line-height:1.8}
+.map p{grid-column:2;font-size:16px;line-height:1.95;color:var(--muted)}
+
+/* support */
+.stairs{display:grid;gap:18px;margin-top:40px}
+.stair{background:var(--bg);padding:30px 26px;border-top:2px solid var(--gold)}
+.stair .tag{font-family:var(--serif-en);font-size:14px;letter-spacing:.3em;color:var(--script-c)}
+.stair h3{margin-top:6px;font-size:21px;line-height:1.7;color:var(--strong)}
+.stair .price{margin-top:6px;font-family:var(--sans);font-size:15px;letter-spacing:.06em;color:var(--strong)}
+.stair p{margin-top:12px;font-size:16.5px;line-height:2}
+.stair ul{margin:14px 0 0;padding:0;list-style:none}
+.stair li{position:relative;padding-left:1.2em;font-size:15.5px;line-height:1.9;color:var(--muted)}
+.stair li::before{content:"・";position:absolute;left:0}
+.stair .note{font-size:15px;color:var(--muted)}
+@media(min-width:768px){.stairs{grid-template-columns:1fr 1fr}}
+.support{display:grid;gap:16px;margin-top:36px}
+.support .card{background:var(--bg);padding:28px 26px;border-top:2px solid var(--gold)}
+.support .tag{font-family:var(--serif-en);font-size:14px;letter-spacing:.3em;color:var(--script-c)}
+.support h3{margin-top:6px;font-size:20px;line-height:1.8}
+.support p{margin-top:10px;font-size:16.5px;line-height:2;color:var(--muted)}
+@media(min-width:768px){.support{grid-template-columns:1fr 1fr}}
+
+/* profile */
+.profile .name{margin-top:6px;font-size:clamp(26px,7vw,34px);letter-spacing:.2em}
+.profile .role{font-family:var(--serif-en);font-size:16px;letter-spacing:.25em;color:var(--script-c)}
+
+/* course table */
+.course{margin-top:36px;border:1px solid var(--line);background:var(--bg)}
+.course .r{display:grid;grid-template-columns:1fr;padding:18px 22px;border-bottom:1px solid var(--line)}
+.course .r:last-child{border-bottom:0}
+.course .k{font-family:var(--sans);font-size:14px;letter-spacing:.14em;color:var(--script-c)}
+.course .v{margin-top:4px;font-size:17px;line-height:1.9}
+@media(min-width:768px){.course .r{grid-template-columns:200px 1fr;align-items:baseline}.course .v{margin-top:0}}
+
+/* faq */
+.faq{margin-top:34px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;position:relative;padding:22px 44px 22px 36px;font-size:18px;line-height:1.8;font-weight:500}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"Q";position:absolute;left:0;top:19px;font-family:var(--serif-en);font-size:24px;color:var(--script-c)}
+.faq summary::after{content:"+";position:absolute;right:6px;top:18px;font-family:var(--serif-en);font-size:26px;color:var(--script-c)}
+.faq details[open] summary::after{content:"−"}
+.faq .a{padding:0 6px 24px 36px;font-size:16.5px;line-height:2;color:var(--muted)}
+
+/* closing */
+.closing{position:relative;color:#fff;text-align:center;padding:0}
+.closing img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;object-position:center 30%}
+.closing::before{content:"";position:absolute;inset:0;z-index:1;background:var(--closing-veil)}
+.closing .in{position:relative;z-index:2;padding:110px 22px}
+.closing .script{color:#fff}
+.closing h2{color:#fff}
+.closing .p{color:rgba(255,255,255,.92)}
+.closing .p strong{color:#fff}
+.closing .core{color:#fff}
+.closing .btn{background:#fff;color:var(--dark)}
+.closing .btn-note{color:rgba(255,255,255,.8)}
+
+footer{padding:36px 22px;text-align:center;font-family:var(--sans);font-size:13px;letter-spacing:.1em;color:var(--muted);background:var(--bg)}
+footer img{height:40px;width:auto;margin:0 auto 12px}
+
+.sp-only{display:inline}@media(min-width:768px){.sp-only{display:none}}
+@media(min-width:1024px){body{font-size:18px}.sec{padding:120px 40px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.photo-wide img{width:100%;height:clamp(280px,48vw,640px);object-fit:cover;object-position:var(--wide-pos)}
+.murmur{border-color:var(--line)}
+.bg-dark .murmur{border-color:rgba(255,255,255,.28)}
+.split .murmur,.split .quote{margin-left:0}
+
+
+/* v7a edits 2026-10-15 */
+.em{font-style:normal;font-weight:600;color:var(--strong);background:linear-gradient(transparent 62%,rgba(200,176,138,.34) 0)}
+.bg-dark .em{color:#fff;background:linear-gradient(transparent 62%,rgba(255,255,255,.22) 0)}
+.strong-murmur p{font-weight:600;opacity:1;font-size:clamp(19px,5.2vw,23px)}
+.reports{list-style:none;margin-top:14px;display:grid;gap:6px}
+.reports li{font-size:clamp(18px,4.8vw,21px);padding-left:22px;position:relative}
+.reports li::before{content:"";position:absolute;left:0;top:1.05em;width:10px;height:1px;background:var(--gold)}
+.hero2{position:relative;background:#fff;overflow:hidden}
+.hero2-img{display:block;width:100%;height:auto;aspect-ratio:1560/1400;min-height:0;object-fit:cover;-webkit-mask-image:linear-gradient(180deg,#000 84%,transparent 100%);mask-image:linear-gradient(180deg,#000 84%,transparent 100%)}
+.hero2-copy{position:relative;z-index:2;padding:14px 22px 64px;margin-top:0}
+.hero2-copy::before{display:none}
+.hero2 .script{font-size:clamp(38px,10vw,64px)}
+.hero2 h1{margin-top:14px;font-size:clamp(28px,7.4vw,50px);line-height:1.6;color:var(--strong)}
+.hero2 .ans{margin-top:22px;font-size:clamp(18px,4.8vw,22px);line-height:2}
+.hero2 .ans b{font-weight:600;color:var(--strong);border-bottom:1px solid var(--gold)}
+.hero2 .punch{margin-top:10px;font-size:clamp(20px,5.4vw,26px);font-weight:600;color:var(--strong);letter-spacing:.12em}
+.hero2 .name{margin-top:28px;padding-top:22px;border-top:1px solid var(--line)}
+.hero2 .name .jp{font-size:clamp(22px,6vw,30px);letter-spacing:.2em;color:var(--strong)}
+.hero2 .name p{margin-top:8px;font-size:16px;line-height:2}
+@media(min-width:1024px){
+  .hero2{min-height:calc(100vh - 72px);display:flex;align-items:center}
+  .hero2-img{position:absolute;top:0;right:0;width:62%;height:100%;min-height:0;object-position:18% 22%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 30%);mask-image:linear-gradient(90deg,transparent 0,#000 30%)}
+  .hero2-copy{margin:0;padding:56px 0 56px 6vw;width:min(640px,50%)}.hero2 h1{font-size:clamp(34px,3.1vw,44px);line-height:1.55}.hero2 .script{font-size:clamp(40px,3.6vw,54px)}.hero2 .ans{font-size:19px}.hero2 .name{margin-top:22px;padding-top:18px}
+  .hero2-copy::before{display:none}
+}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cgrid img{width:100%;height:100%;object-fit:cover}
+.cgrid .c1{grid-row:span 2}
+.cgrid .c2,.cgrid .c3{aspect-ratio:4/3}
+.price-table{margin-top:36px;border:1px solid var(--line);background:var(--bg)}
+.pt-head{text-align:center;padding:30px 20px;background:var(--soft);border-bottom:1px solid var(--line)}
+.pt-en{font-family:var(--script);font-size:34px;color:var(--script-c);line-height:1.2}
+.pt-name{margin-top:6px;font-size:22px;letter-spacing:.16em;color:var(--strong)}
+.pt-term{margin-top:4px;font-family:var(--sans);font-size:14px;letter-spacing:.14em;color:var(--muted)}
+.pt-row{display:grid;grid-template-columns:44px 1fr;gap:2px 10px;padding:18px 22px;border-bottom:1px solid var(--line)}
+.pt-no{font-family:var(--serif-en);font-size:20px;color:var(--script-c);grid-row:span 2}
+.pt-k{font-size:17px;color:var(--strong)}
+.pt-v{font-size:15px;color:var(--muted)}
+@media(min-width:768px){.pt-row{grid-template-columns:56px 1fr 1fr;align-items:center}.pt-no{grid-row:auto}.pt-v{text-align:right}}
+.pt-price{text-align:center;padding:30px 20px;background:var(--beige)}
+.pt-yen{margin-top:6px;font-family:var(--serif-en);font-size:clamp(40px,10vw,54px);letter-spacing:.06em;color:var(--strong);line-height:1.2}
+.pt-sub{margin-top:6px;font-family:var(--sans);font-size:14px;color:var(--muted);letter-spacing:.06em}
+
+/* v7a edits round 2 (2026-10-15) */
+/* 透かし文字は、文字の後ろでちらつかないよう、ごく薄く小さく */
+.watermark{opacity:.45;font-size:clamp(90px,18vw,170px)}
+.wm-tr{top:-10px;right:-20px}.wm-tl{top:-10px;left:-10px}
+/* 「答え」の節：明るい面で読みやすく */
+.bg-dark .script{color:var(--script-c)}
+.bg-dark .p strong{color:var(--strong)}
+.bg-dark .murmur{border-color:var(--line)}
+.bg-dark .quote{background:#fff}
+.bg-dark .quote figcaption{color:var(--muted)}
+.bg-dark .em{color:var(--strong);background:linear-gradient(transparent 62%,rgba(200,176,138,.34) 0)}
+.bg-dark h2{color:var(--strong)}
+/* 本文の折り返しを自然に */
+.p,.reader,.worry li,.quote blockquote{text-wrap:pretty}
+.split>div:not(.ph){max-width:560px}
+/* 長い文の横の写真は、読み進めても隣に残るように */
+@media(min-width:900px){
+  .split{align-items:start}
+  .split .ph{position:sticky;top:110px}
+}
+.howlist{list-style:none;margin-top:18px;display:grid;gap:4px}
+.howlist li{position:relative;padding-left:22px;font-size:17px}
+.howlist li::before{content:"";position:absolute;left:0;top:1.05em;width:10px;height:1px;background:var(--gold)}
+/* トップ：スタジオの光いっぱいを背景に（PC） */
+@media(min-width:1024px){
+  .hero2{background:#fff url(images_v3/hero_pc.jpg) right bottom/cover no-repeat}
+  .hero2-img{display:none}
+  .hero2-copy{width:min(620px,46%)}
+}
+/* ブリストルの写真：前後をぼかしてつなぐ */
+.photo-wide{background:var(--bg)}
+.photo-wide img{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 18%,#000 82%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 18%,#000 82%,transparent 100%)}
+/* コミュニティ：写真を重ねる */
+.collage{position:relative;aspect-ratio:1/1.05;width:100%}
+.collage img{position:absolute;object-fit:cover;border:6px solid #fff;box-shadow:0 18px 40px rgba(71,76,102,.16)}
+.collage .c1{left:0;top:0;width:62%;height:72%}
+.collage .c2{right:0;top:14%;width:52%;height:42%;z-index:2}
+.collage .c3{left:18%;bottom:0;width:56%;height:40%;z-index:3}
+.cgrid .c1,.cgrid .c2,.cgrid .c3{aspect-ratio:auto}
+/* プロフィール：スタジオの光を背景に（奈央子さんの形） */
+.profile2{position:relative;background:#fff}
+.profile2-img{display:block;width:100%;height:auto;aspect-ratio:1560/1500;object-fit:cover;-webkit-mask-image:linear-gradient(180deg,#000 84%,transparent 100%);mask-image:linear-gradient(180deg,#000 84%,transparent 100%)}
+.profile2-copy{padding:14px 22px 80px;margin-top:0;max-width:640px;position:relative;z-index:2}
+.profile2 .role{font-family:var(--serif-en);font-size:16px;letter-spacing:.25em;color:var(--script-c)}
+.profile2 .name{margin-top:6px;font-size:clamp(26px,7vw,34px);letter-spacing:.2em;color:var(--strong)}
+@media(min-width:1024px){
+  .profile2{background:#fff url(images/profile2_pc.jpg?v=5) right bottom/cover no-repeat;min-height:760px;display:flex;align-items:center;justify-content:flex-start;overflow:hidden}
+  .profile2-img{display:none}
+  .profile2-copy{width:min(560px,46%);margin-left:6vw;padding:96px 0}
+}
+
+/* collage fix */
+.split .ph.collage{position:relative;aspect-ratio:1/1.12;width:100%}
+.split .ph.collage img{position:absolute;width:auto;height:auto;object-fit:cover;aspect-ratio:auto;border:6px solid #fff;box-shadow:0 18px 40px rgba(71,76,102,.18)}
+.split .ph.collage img.c1{left:0;top:0;width:56%;height:66%;z-index:1;object-position:50% 70%}
+.split .ph.collage img.c2{right:0;top:22%;width:62%;height:36%;z-index:2}
+.split .ph.collage img.c3{left:10%;bottom:0;width:64%;height:38%;z-index:3;object-position:50% 40%}
+
+/* round 3 (2026-10-15) */
+.script.sm{font-size:clamp(30px,7vw,42px);margin-bottom:2px}
+@media(min-width:900px){.in.split.bigph{max-width:1280px;grid-template-columns:7fr 6fr;gap:64px}.split.bigph>div:not(.ph){max-width:600px}}
+#future .watermark{right:24px}
+.split.bigph .ph.tall img{aspect-ratio:4/5}
+.after-split{margin-top:56px}
+.after-split .quote{margin:0 auto 10px}
+.vp{width:84px;height:84px;border-radius:50%;object-fit:cover;object-position:50% 25%;margin-bottom:14px;border:3px solid #fff;box-shadow:0 6px 18px rgba(71,76,102,.14)}
+.vp-on{object-position:50% 30%}.vp-af{object-position:50% 20%}.vp-es{object-position:50% 40%}.vp-so{object-position:50% 20%}.vp-a{object-position:50% 30%}
+.split .ph.mosaic{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.split .ph.mosaic img{position:static;width:100%;height:100%;object-fit:cover;aspect-ratio:auto;border:0;box-shadow:none}
+.split .ph.mosaic .c1{grid-row:span 2;object-position:50% 75%}
+.split .ph.mosaic .c2,.split .ph.mosaic .c3{aspect-ratio:4/3}
+.split .ph.mosaic .c2{object-position:60% 40%}
+.split .ph.mosaic .c3{object-position:50% 30%}
+
+/* round 6: 元写真ベースの背景・文字の重心とコントラスト */
+.hero2 .script{color:#66787f}
+.hero2 h1{color:#2f3350}
+.hero2 .ans,.hero2 .name p{color:#34384b}
+.hero2 .punch,.hero2 .name .jp{color:#2f3350}
+.profile2 .role{color:#66787f}
+.profile2 .name,.profile2 .big,.profile2 .core{color:#2f3350}
+.profile2 .p{color:#34384b}
+.hero2-copy{padding:18px 22px 56px}
+.profile2-copy{padding:18px 22px 72px}
+@media(min-width:1024px){
+  .hero2{min-height:0!important}
+  .hero2-copy{width:min(940px,66%);padding:44px 0 48px 7vw}
+  .hero2 .ans,.hero2 .name{max-width:760px}
+  .hero2 .script{font-size:clamp(36px,3.2vw,48px);line-height:1.1}
+  .hero2 h1{margin-top:10px;font-size:clamp(30px,2.5vw,38px);line-height:1.65}
+  .hero2 .ans{margin-top:16px;font-size:18px;line-height:2}
+  .hero2 .punch{margin-top:6px;font-size:21px}
+  .hero2 .name{margin-top:20px;padding-top:16px}
+  .hero2 .name .jp{font-size:24px}
+  .hero2 .name p{font-size:16px;line-height:1.9}
+  .hero2 .btn-wrap{margin-top:22px}
+  .hero2 .name p{max-width:30em}
+  .profile2-copy{width:min(620px,48%);margin-left:7vw;padding:104px 0}
+  .profile2 .p{font-size:17px}
+}
+
+/* round 7: 読みやすさ・下端のつながり */
+.hero2 .name p{font-size:17px;line-height:2}
+.hero2 .name .jp{font-size:clamp(23px,6vw,28px)}
+.profile2 .p{font-size:18px;line-height:2.1}
+.profile2 .big{font-size:clamp(21px,5.4vw,26px)}
+.profile2 .core{font-size:clamp(24px,6.4vw,30px)}
+.hero2::after,.profile2::after{content:"";position:absolute;left:0;right:0;bottom:0;height:90px;z-index:1;pointer-events:none}
+.hero2::after{background:linear-gradient(180deg,rgba(251,250,248,0),#FBFAF8)}
+.profile2::after{background:linear-gradient(180deg,rgba(255,255,255,0),#fff)}
+@media(max-width:1023px){.hero2::after,.profile2::after{display:none}}
+@media(min-width:1024px){
+  .hero2 .ans{font-size:20px;line-height:2.05}
+  .hero2 .punch{font-size:23px}
+  .hero2 .name .jp{font-size:27px}
+  .hero2 .name p{font-size:18px;line-height:1.95}
+  .hero2 .ans,.hero2 .name{max-width:820px}
+  .hero2-copy{padding:30px 0 34px 7vw}
+  .profile2 .p{font-size:19px;line-height:2.1}
+  .profile2 .big{font-size:25px}
+  .profile2 .core{font-size:30px}
+  .profile2 .name{font-size:36px}
+}
+
+/* round 8: 筆記体 = Herr Von Muellerhoff（0.6px＋横に14%広げる／濃いチャコールネイビー） */
+:root{--script:"Herr Von Muellerhoff","Alex Brush",cursive;--script-ink:#2c3148}
+.script{font-size:calc(clamp(40px,10vw,64px)*1.3);letter-spacing:.6px;color:var(--script-ink);transform:scaleX(1.14);transform-origin:left center;line-height:1.1}
+.center .script,.script.center,.center.script,.closing .script,.bg-dark .script{transform-origin:center center}
+.bg-dark .script{color:var(--script-ink)}
+.closing .script{color:#fff}
+.hero2 .script{font-size:calc(clamp(38px,10vw,64px)*1.1);color:var(--script-ink)}
+.step .en{font-size:46px;color:var(--script-ink);letter-spacing:.6px}
+.pt-en{font-size:42px;color:var(--script-ink);letter-spacing:.6px}
+@media(min-width:1024px){
+  .hero2 .script{font-size:calc(clamp(36px,3.2vw,48px)*1.35)}
+  .step .en{font-size:42px}
+}
+@media(max-width:600px){.script{transform:scaleX(1.06)}.hero2 .script{transform:scaleX(1.1)}}
+
+/* コースと受講料の英字は、読みやすいブロック体（筆記体にしない） */
+#course .script{font-family:"Cormorant Garamond","Shippori Mincho B1",serif;font-weight:500;font-size:clamp(32px,8vw,48px);letter-spacing:.08em;transform:none;line-height:1.3;color:var(--strong)}
+#course .pt-en{font-family:"Cormorant Garamond","Shippori Mincho B1",serif;font-weight:500;font-size:clamp(24px,6vw,32px);letter-spacing:.08em;line-height:1.4;color:var(--strong)}
+
+/* round 9 */
+.pre-voices{margin:30px auto 0;max-width:640px;padding:22px 26px;background:var(--bg);border-left:2px solid var(--gold)}
+.pre-voices .pv-h{font-family:var(--serif-en);font-size:14px;letter-spacing:.3em;color:var(--script-c);margin:0 0 6px}
+.pre-voices p{font-size:17.5px;line-height:2;margin:6px 0 0}
+.pre-voices p span{display:block;font-family:var(--sans);font-size:13.5px;color:var(--muted);letter-spacing:.04em}
+.voice blockquote+blockquote{margin-top:10px;padding-top:0;border-top:0}
+.flow{list-style:none;margin:30px auto 0;max-width:560px;text-align:left;display:grid;gap:10px}
+.flow li{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:baseline;font-size:17px;line-height:1.9;color:rgba(255,255,255,.95)}
+.flow b{font-family:var(--serif-en);font-size:22px;font-weight:400;color:#fff}
+@media(min-width:768px){.support .card:last-child{grid-column:1 / -1}}
+
+/* ---- Fortune Compass だけの追加 ---- */
+body{word-break:keep-all;overflow-wrap:anywhere}
+jp-nw{display:inline-block}
+.fc-q{margin-top:10px;font-size:clamp(16px,4.2vw,19px);color:var(--muted);letter-spacing:.08em}
+.fc-sub{margin-top:16px;font-size:16px;line-height:2}
+.fc-btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-start;text-align:left}
+.btn-ghost{background:transparent;color:var(--dark);border:1px solid var(--dark)}
+.btn-ghost::after{content:""}
+.hero2 .btn-note{text-align:left;line-height:1.9}
+.fc-note{margin-top:16px;font-family:var(--sans);font-size:14px;line-height:1.9;color:var(--muted)}
+.fc-muted{color:var(--muted);font-size:16px}
+.fc-opt{font-size:15px;color:var(--muted);line-height:1.9}
+.stars5{display:grid;gap:1px;background:var(--line);border:1px solid var(--line)}
+.star{background:var(--bg);display:grid;grid-template-columns:8.5em 1fr auto;align-items:baseline;gap:12px;padding:18px 22px}
+.star .en{font-family:var(--serif-en);font-style:italic;font-size:17px;letter-spacing:.08em;color:var(--script-c)}
+.star .ja{font-size:19px;color:var(--strong);font-weight:500}
+.star .k{font-family:var(--sans);font-size:14px;color:var(--muted);white-space:nowrap}
+.star.key{background:var(--dark)}
+.star.key .en{color:var(--on-dark-script)}.star.key .ja{color:#fff}.star.key .k{color:var(--on-dark-muted)}
+@media(max-width:520px){.star{grid-template-columns:1fr auto;gap:0 12px;padding:14px 18px}.star .en{grid-column:1/-1;font-size:15px}}
+.sample{margin:44px auto 0;max-width:720px;background:var(--bg);border-top:1px solid var(--gold);padding:30px 26px}
+.sample .ask{margin-top:12px;font-size:clamp(18px,4.6vw,20px);color:var(--strong);border-left:2px solid var(--gold);padding-left:14px}
+.flow3{display:grid;gap:10px;margin-top:20px}
+.flow3 div{background:var(--soft);padding:14px 18px;font-size:16px;line-height:1.9}
+.flow3 b{display:block;font-weight:600;color:var(--strong)}
+.have .fc-wide{grid-column:1/-1}
+.fc-pages{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:26px}
+.fc-pages figure{margin:0;text-align:center}
+.fc-pages img{width:100%;display:block;box-shadow:0 6px 18px rgba(64,17,22,.14);border:1px solid var(--line)}
+.fc-pages figcaption{margin-top:8px;font-size:13px;color:var(--strong);letter-spacing:.06em}
+@media(max-width:700px){.fc-pages{grid-template-columns:repeat(2,1fr)}.fc-pages figure:first-child{grid-column:1/-1;max-width:60%;margin:0 auto}}
+.pt-price{border-top:1px solid var(--line)}
+.fc-price{font-family:var(--serif-en);font-size:46px;line-height:1.3;color:var(--strong);letter-spacing:.04em}
+.fc-price span{font-family:var(--mincho);font-size:20px;margin-left:4px}
+.fc-notes{margin-top:20px;font-family:var(--sans);font-size:14px;line-height:1.9;color:var(--muted)}
+.fc-notes p+p{margin-top:4px}
+.fc-date{font-family:var(--serif-en);font-size:clamp(64px,16vw,110px);line-height:1;color:var(--gold);font-weight:300}
+.fc-sign{margin-top:28px;font-size:18px;letter-spacing:.3em}
+.fc-sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;align-items:center;gap:12px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .3s}
+.fc-sticky.on{transform:none}
+.fc-sticky .pp{font-size:14px;color:var(--strong);white-space:nowrap}
+.fc-sticky .btn{flex:1;min-height:48px;padding:10px 16px;font-size:16px}
+@media(min-width:900px){.fc-sticky{display:none}}
+footer a{color:var(--muted)}
+.hero2-img{aspect-ratio:4/5;object-position:60% 30%}
+@media(min-width:1024px){.hero2{background:#fff;min-height:720px}.hero2::before{display:none}.hero2-img{display:block;position:absolute;top:0;right:0;width:56%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:60% 20%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 30%);mask-image:linear-gradient(90deg,transparent 0,#000 30%)}.hero2-copy{width:min(600px,48%)}}
+.closing img{object-position:72% 40%}
+@media(max-width:899px){.closing{background:var(--dark)}.closing img{position:static;height:auto;aspect-ratio:4/3;object-position:66% 35%}.closing::before{display:none}.closing .in{padding:56px 22px 110px}}
+.script{overflow-wrap:break-word;max-width:100%}
+@media(min-width:900px){.closing{text-align:left}.closing .in{margin:0 0 0 7vw;max-width:560px}.closing::before{background:linear-gradient(90deg,rgba(71,76,102,.86) 0,rgba(71,76,102,.62) 45%,rgba(71,76,102,.05) 75%)}.closing .btn-wrap{text-align:left}}
+.map .row .m{grid-column:1;grid-row:1 / span 2}.map .row h3,.map .row p{grid-column:2}
+.course.qs .r{grid-template-columns:56px 1fr}
+#story h2{font-size:clamp(23px,5.6vw,31px)}
+.photo-wide img{object-position:50% 55%}
+
+/* ===== v3：Hiroko GraceのLPを手本に、ボルドー×ピンク ===== */
+:root{
+  --bg:#ffffff;--soft:#faf6f3;--beige:#f3e6e0;--blue:#f7ebe9;--dark:#7a2e40;
+  --text:#4a3b3d;--strong:#401116;--muted:#857376;--script-c:#b55a6f;--wm:rgba(207,122,132,.16);
+  --line:#ecdcd7;--gold:#c09b2a;--accent:#7a2e40;--on-accent:#fff;
+  --on-dark:#fff;--on-dark-script:#f3cfd6;--on-dark-muted:#efd9dd;--quote-bg:#faf6f3;
+  --hd-bg:rgba(255,255,255,.94);--emph:#ab4e62;
+}
+.p strong,.hero2 .ans b{color:var(--emph)}
+.bg-bord{background:var(--dark);color:#fff}
+.bg-bord h2,.bg-bord h3,.bg-bord .big,.bg-bord .core{color:#fff}
+.bg-bord .p,.bg-bord p{color:#f6e9eb}
+.bg-bord .p strong{color:#fff;border-bottom:1px solid #e8b9c3}
+.bg-bord .script{color:var(--on-dark-script)}
+.bg-bord .label{color:#e8c9cf}
+.bg-bord .watermark{color:rgba(255,255,255,.07)}
+.bg-bord .fc-note{color:#e8cfd4}
+.bg-bord .objection{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25)}
+.bg-bord .objection .q{color:#fff}
+.bg-bord .btn{background:#fff;color:var(--dark)}
+.bg-bord .btn-note{color:#efd9dd}
+.bg-bord .fc-date{color:#e6c77a}
+.bg-blush{background:var(--blue)}
+.bg-blue{background:var(--blue)}
+.fc-ic{display:block;width:64px;height:auto;margin:0 auto 6px;mix-blend-mode:multiply}
+.bg-bord .fc-ic{mix-blend-mode:normal;border-radius:50%;width:70px}
+.fc-sig{font-family:var(--script);font-size:clamp(30px,7vw,42px);color:var(--script-c);line-height:1.2;margin-top:6px}
+.fc-brand{font-family:var(--serif-en);font-size:clamp(17px,4vw,20px);letter-spacing:.32em;text-transform:uppercase;color:var(--script-c)}
+/* hero */
+.fc-hero{background:var(--soft);display:grid;grid-template-columns:1fr;padding-top:0}
+.fc-hero-ph img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 45%}
+.fc-hero-copy{padding:34px 22px 64px}
+.fc-hero h1{margin-top:12px;font-size:clamp(28px,7.6vw,48px);line-height:1.6;color:var(--strong);font-weight:500}
+.fc-hero .ans{margin-top:18px;font-size:clamp(17px,4.5vw,20px);line-height:2}
+.fc-hero .ans b{font-weight:600;color:var(--emph);border-bottom:1px solid var(--gold)}
+.fc-hero .btn-note{text-align:left;line-height:1.9}
+@media(min-width:1024px){
+  .fc-hero{grid-template-columns:1fr 1fr;min-height:780px}
+  .fc-hero-ph{order:2;position:relative}
+  .fc-hero-ph img{position:absolute;inset:0;height:100%;aspect-ratio:auto;object-position:50% 55%}
+  .fc-hero-copy{align-self:center;padding:72px 56px 72px 7vw}
+}
+/* illustration / photos */
+.fc-illust{max-width:520px;margin:36px auto 10px}
+.fc-illust img{width:100%;border-radius:50%;aspect-ratio:1/1;object-fit:cover;box-shadow:0 0 0 10px #fff,0 0 0 11px var(--line)}
+.fc-round{border-radius:50%;aspect-ratio:1/1;object-fit:cover;object-position:50% 40%;width:100%}
+#entry .ph{max-width:460px;margin:0 auto}
+.fc-prof2{margin-top:34px}
+.fc-prof2 img{width:100%;aspect-ratio:3/2;object-fit:cover}
+#story .ph img{aspect-ratio:3/4;object-fit:cover;object-position:50% 40%}
+#profile .ph img{aspect-ratio:2/3;object-fit:cover}
+.photo-wide img{object-position:40% 60%}
+.btn{border-radius:2px}
+.script{color:#8a3a4e}
+.bg-bord .script{color:#f3cfd6}
+.fc-ic{background:transparent}
+.fc-ladder{display:grid;gap:18px;margin:40px auto 0;max-width:1000px;text-align:left}
+.fc-ladder .st{background:var(--soft);border-top:2px solid var(--dark);padding:26px 24px}
+.fc-ladder .no{font-family:var(--serif-en);color:var(--emph);letter-spacing:.2em;font-size:14px}
+.fc-ladder h3{font-size:clamp(18px,4.6vw,21px);color:var(--strong);margin-top:6px}
+.fc-ladder .t{font-family:var(--script);color:var(--script-c);font-size:24px;margin:2px 0 10px}
+.fc-ladder p{font-size:15px;line-height:1.95}
+.fc-ladder .st:nth-child(3){background:var(--dark);color:#fff}.fc-ladder .st:nth-child(3) h3,.fc-ladder .st:nth-child(3) p{color:#fff}.fc-ladder .st:nth-child(3) .no,.fc-ladder .st:nth-child(3) .t{color:#f3cfd6}
+@media(min-width:900px){.fc-ladder{grid-template-columns:repeat(3,1fr)}}
+.have .item{border-color:var(--line)}
+.have .num,.future .no{color:var(--emph)}
+.star.key{background:#fff}
+.bg-bord .stars5{background:rgba(255,255,255,.25);border-color:rgba(255,255,255,.25)}
+.bg-bord .star{background:rgba(255,255,255,.06)}
+.bg-bord .star .en{color:#f3cfd6}.bg-bord .star .ja{color:#fff}.bg-bord .star .k{color:#e8cfd4}
+.bg-bord .star.key{background:#fff}.bg-bord .star.key .en{color:var(--script-c)}.bg-bord .star.key .ja{color:var(--strong)}.bg-bord .star.key .k{color:var(--muted)}
+@media(min-width:1280px){body{font-size:19.04px}.pending{font-size:15.68px}.hd .hd-cta{font-size:15.68px}.hd nav{font-size:15.68px}.in{max-width:1209.6px}.narrow{max-width:761.6px}.script{font-size:clamp(44.8px,11.2vw,71.68px)}.label{font-size:15.68px}h2{font-size:clamp(28px,7.17vw,42.56px)}.watermark{font-size:clamp(123.2px,29.12vw,257.6px)}.big{font-size:clamp(23.52px,6.05vw,31.36px)}.btn{font-size:19.04px}.btn-note{font-size:15.68px}.hero .script{font-size:clamp(42.56px,11.2vw,69.44px)}.hero h1{font-size:clamp(31.36px,8.29vw,56px)}.hero .ans{font-size:clamp(20.16px,5.38vw,24.64px)}.hero .punch{font-size:clamp(22.4px,6.05vw,29.12px)}.hero .name .jp{font-size:clamp(24.64px,6.72vw,33.6px)}.hero .name p{font-size:17.92px}.reader{font-size:20.16px}.worry li{font-size:19.6px}.murmur{max-width:582.4px}.murmur p{font-size:clamp(20.16px,5.38vw,23.52px)}.quote{max-width:716.8px}.quote blockquote{font-size:clamp(20.16px,5.38vw,23.52px)}.quote figcaption{font-size:15.68px}.pillars{max-width:851.2px}.pillar .en{font-size:29.12px}.pillar p{font-size:21.28px}.objection{max-width:806.4px}.objection .q{font-size:clamp(21.28px,5.6vw,25.76px)}.core{font-size:clamp(24.64px,6.72vw,35.84px)}.future .no{font-size:38.08px}.future h3{font-size:21.28px}.future p{font-size:17.92px}.step .en{font-size:44.8px}.step h3{font-size:24.64px}.step p{font-size:18.48px}.step .en{font-size:38.08px}.have .num{font-size:20.16px}.have h3{font-size:22.4px}.have p{font-size:18.48px}.cal{font-size:clamp(22.4px,6.05vw,30.24px)}.voice-group{font-size:clamp(21.28px,5.6vw,25.76px)}.voice .who{font-size:26.88px}.voice .who span{font-size:15.68px}.voice .before{font-size:17.92px}.voice blockquote{font-size:20.16px}.voice .src{font-size:15.68px}.video-slots{max-width:1254.4px}.video-cap{font-size:15.68px}.video-sum{font-size:15.68px}.disclaimer{font-size:15.68px}.map .m{font-size:16.8px}.map h3{font-size:21.28px}.map p{font-size:17.92px}.stair .tag{font-size:15.68px}.stair h3{font-size:23.52px}.stair .price{font-size:16.8px}.stair p{font-size:18.48px}.stair li{font-size:17.36px}.stair .note{font-size:16.8px}.support .tag{font-size:15.68px}.support h3{font-size:22.4px}.support p{font-size:18.48px}.profile .name{font-size:clamp(29.12px,7.84vw,38.08px)}.profile .role{font-size:17.92px}.course .k{font-size:15.68px}.course .v{font-size:19.04px}.faq summary{font-size:20.16px}.faq summary::before{font-size:26.88px}.faq summary::after{font-size:29.12px}.faq .a{font-size:18.48px}footer{font-size:14.56px}body{font-size:20.16px}.strong-murmur p{font-size:clamp(21.28px,5.82vw,25.76px)}.reports li{font-size:clamp(20.16px,5.38vw,23.52px)}.hero2 .script{font-size:clamp(42.56px,11.2vw,71.68px)}.hero2 h1{font-size:clamp(31.36px,8.29vw,56px)}.hero2 .ans{font-size:clamp(20.16px,5.38vw,24.64px)}.hero2 .punch{font-size:clamp(22.4px,6.05vw,29.12px)}.hero2 .name .jp{font-size:clamp(24.64px,6.72vw,33.6px)}.hero2 .name p{font-size:17.92px}.hero2 h1{font-size:clamp(38.08px,3.47vw,49.28px)}.hero2 .script{font-size:clamp(44.8px,4.03vw,60.48px)}.hero2 .ans{font-size:21.28px}.pt-en{font-size:38.08px}.pt-name{font-size:24.64px}.pt-term{font-size:15.68px}.pt-no{font-size:22.4px}.pt-k{font-size:19.04px}.pt-v{font-size:16.8px}.pt-yen{font-size:clamp(44.8px,11.2vw,60.48px)}.pt-sub{font-size:15.68px}.watermark{font-size:clamp(100.8px,20.16vw,190.4px)}.split>div:not(.ph){max-width:627.2px}.howlist li{font-size:19.04px}.profile2-copy{max-width:716.8px}.profile2 .role{font-size:17.92px}.profile2 .name{font-size:clamp(29.12px,7.84vw,38.08px)}.script.sm{font-size:clamp(33.6px,7.84vw,47.04px)}.in.split.bigph{max-width:1433.6px}.split.bigph>div:not(.ph){max-width:672px}.hero2 .ans,.hero2 .name{max-width:851.2px}.hero2 .script{font-size:clamp(40.32px,3.58vw,53.76px)}.hero2 h1{font-size:clamp(33.6px,2.8vw,42.56px)}.hero2 .ans{font-size:20.16px}.hero2 .punch{font-size:23.52px}.hero2 .name .jp{font-size:26.88px}.hero2 .name p{font-size:17.92px}.profile2 .p{font-size:19.04px}.hero2 .name p{font-size:19.04px}.hero2 .name .jp{font-size:clamp(25.76px,6.72vw,31.36px)}.profile2 .p{font-size:20.16px}.profile2 .big{font-size:clamp(23.52px,6.05vw,29.12px)}.profile2 .core{font-size:clamp(26.88px,7.17vw,33.6px)}.hero2 .ans{font-size:22.4px}.hero2 .punch{font-size:25.76px}.hero2 .name .jp{font-size:30.24px}.hero2 .name p{font-size:20.16px}.hero2 .ans,.hero2 .name{max-width:918.4px}.profile2 .p{font-size:21.28px}.profile2 .big{font-size:28px}.profile2 .core{font-size:33.6px}.profile2 .name{font-size:40.32px}.script{font-size:calc(clamp(44.8px,11.2vw,71.68px)*1.3)}.hero2 .script{font-size:calc(clamp(42.56px,11.2vw,71.68px)*1.1)}.step .en{font-size:51.52px}.pt-en{font-size:47.04px}.hero2 .script{font-size:calc(clamp(40.32px,3.58vw,53.76px)*1.35)}.step .en{font-size:47.04px}#course .script{font-size:clamp(35.84px,8.96vw,53.76px)}#course .pt-en{font-size:clamp(26.88px,6.72vw,35.84px)}.pre-voices{max-width:716.8px}.pre-voices .pv-h{font-size:15.68px}.pre-voices p{font-size:19.6px}.pre-voices p span{font-size:15.12px}.flow{max-width:627.2px}.flow li{font-size:19.04px}.flow b{font-size:24.64px}.fc-q{font-size:clamp(17.92px,4.7vw,21.28px)}.fc-sub{font-size:17.92px}.fc-note{font-size:15.68px}.fc-muted{font-size:17.92px}.fc-opt{font-size:16.8px}.star .en{font-size:19.04px}.star .ja{font-size:21.28px}.star .k{font-size:15.68px}.sample{max-width:806.4px}.sample .ask{font-size:clamp(20.16px,5.15vw,22.4px)}.flow3 div{font-size:17.92px}.fc-pages figcaption{font-size:14.56px}.fc-price{font-size:51.52px}.fc-price span{font-size:22.4px}.fc-notes{font-size:15.68px}.fc-date{font-size:clamp(71.68px,17.92vw,123.2px)}.fc-sign{font-size:20.16px}.fc-sticky .pp{font-size:15.68px}.fc-sticky .btn{font-size:17.92px}.closing .in{max-width:627.2px}#story h2{font-size:clamp(25.76px,6.27vw,34.72px)}.fc-sig{font-size:clamp(33.6px,7.84vw,47.04px)}.fc-brand{font-size:clamp(19.04px,4.48vw,22.4px)}.fc-hero h1{font-size:clamp(31.36px,8.51vw,53.76px)}.fc-hero .ans{font-size:clamp(19.04px,5.04vw,22.4px)}.fc-illust{max-width:582.4px}#entry .ph{max-width:515.2px}.fc-ladder{max-width:1120px}.fc-ladder .no{font-size:15.68px}.fc-ladder h3{font-size:clamp(20.16px,5.15vw,23.52px)}.fc-ladder .t{font-size:26.88px}.fc-ladder p{font-size:16.8px}}
+@media(min-width:1600px){body{font-size:20.74px}.pending{font-size:17.08px}.hd .hd-cta{font-size:17.08px}.hd nav{font-size:17.08px}.in{max-width:1317.6px}.narrow{max-width:829.6px}.script{font-size:clamp(48.8px,12.2vw,78.08px)}.label{font-size:17.08px}h2{font-size:clamp(30.5px,7.81vw,46.36px)}.watermark{font-size:clamp(134.2px,31.72vw,280.6px)}.big{font-size:clamp(25.62px,6.59vw,34.16px)}.btn{font-size:20.74px}.btn-note{font-size:17.08px}.hero .script{font-size:clamp(46.36px,12.2vw,75.64px)}.hero h1{font-size:clamp(34.16px,9.03vw,61px)}.hero .ans{font-size:clamp(21.96px,5.86vw,26.84px)}.hero .punch{font-size:clamp(24.4px,6.59vw,31.72px)}.hero .name .jp{font-size:clamp(26.84px,7.32vw,36.6px)}.hero .name p{font-size:19.52px}.reader{font-size:21.96px}.worry li{font-size:21.35px}.murmur{max-width:634.4px}.murmur p{font-size:clamp(21.96px,5.86vw,25.62px)}.quote{max-width:780.8px}.quote blockquote{font-size:clamp(21.96px,5.86vw,25.62px)}.quote figcaption{font-size:17.08px}.pillars{max-width:927.2px}.pillar .en{font-size:31.72px}.pillar p{font-size:23.18px}.objection{max-width:878.4px}.objection .q{font-size:clamp(23.18px,6.1vw,28.06px)}.core{font-size:clamp(26.84px,7.32vw,39.04px)}.future .no{font-size:41.48px}.future h3{font-size:23.18px}.future p{font-size:19.52px}.step .en{font-size:48.8px}.step h3{font-size:26.84px}.step p{font-size:20.13px}.step .en{font-size:41.48px}.have .num{font-size:21.96px}.have h3{font-size:24.4px}.have p{font-size:20.13px}.cal{font-size:clamp(24.4px,6.59vw,32.94px)}.voice-group{font-size:clamp(23.18px,6.1vw,28.06px)}.voice .who{font-size:29.28px}.voice .who span{font-size:17.08px}.voice .before{font-size:19.52px}.voice blockquote{font-size:21.96px}.voice .src{font-size:17.08px}.video-slots{max-width:1366.4px}.video-cap{font-size:17.08px}.video-sum{font-size:17.08px}.disclaimer{font-size:17.08px}.map .m{font-size:18.3px}.map h3{font-size:23.18px}.map p{font-size:19.52px}.stair .tag{font-size:17.08px}.stair h3{font-size:25.62px}.stair .price{font-size:18.3px}.stair p{font-size:20.13px}.stair li{font-size:18.91px}.stair .note{font-size:18.3px}.support .tag{font-size:17.08px}.support h3{font-size:24.4px}.support p{font-size:20.13px}.profile .name{font-size:clamp(31.72px,8.54vw,41.48px)}.profile .role{font-size:19.52px}.course .k{font-size:17.08px}.course .v{font-size:20.74px}.faq summary{font-size:21.96px}.faq summary::before{font-size:29.28px}.faq summary::after{font-size:31.72px}.faq .a{font-size:20.13px}footer{font-size:15.86px}body{font-size:21.96px}.strong-murmur p{font-size:clamp(23.18px,6.34vw,28.06px)}.reports li{font-size:clamp(21.96px,5.86vw,25.62px)}.hero2 .script{font-size:clamp(46.36px,12.2vw,78.08px)}.hero2 h1{font-size:clamp(34.16px,9.03vw,61px)}.hero2 .ans{font-size:clamp(21.96px,5.86vw,26.84px)}.hero2 .punch{font-size:clamp(24.4px,6.59vw,31.72px)}.hero2 .name .jp{font-size:clamp(26.84px,7.32vw,36.6px)}.hero2 .name p{font-size:19.52px}.hero2 h1{font-size:clamp(41.48px,3.78vw,53.68px)}.hero2 .script{font-size:clamp(48.8px,4.39vw,65.88px)}.hero2 .ans{font-size:23.18px}.pt-en{font-size:41.48px}.pt-name{font-size:26.84px}.pt-term{font-size:17.08px}.pt-no{font-size:24.4px}.pt-k{font-size:20.74px}.pt-v{font-size:18.3px}.pt-yen{font-size:clamp(48.8px,12.2vw,65.88px)}.pt-sub{font-size:17.08px}.watermark{font-size:clamp(109.8px,21.96vw,207.4px)}.split>div:not(.ph){max-width:683.2px}.howlist li{font-size:20.74px}.profile2-copy{max-width:780.8px}.profile2 .role{font-size:19.52px}.profile2 .name{font-size:clamp(31.72px,8.54vw,41.48px)}.script.sm{font-size:clamp(36.6px,8.54vw,51.24px)}.in.split.bigph{max-width:1561.6px}.split.bigph>div:not(.ph){max-width:732px}.hero2 .ans,.hero2 .name{max-width:927.2px}.hero2 .script{font-size:clamp(43.92px,3.9vw,58.56px)}.hero2 h1{font-size:clamp(36.6px,3.05vw,46.36px)}.hero2 .ans{font-size:21.96px}.hero2 .punch{font-size:25.62px}.hero2 .name .jp{font-size:29.28px}.hero2 .name p{font-size:19.52px}.profile2 .p{font-size:20.74px}.hero2 .name p{font-size:20.74px}.hero2 .name .jp{font-size:clamp(28.06px,7.32vw,34.16px)}.profile2 .p{font-size:21.96px}.profile2 .big{font-size:clamp(25.62px,6.59vw,31.72px)}.profile2 .core{font-size:clamp(29.28px,7.81vw,36.6px)}.hero2 .ans{font-size:24.4px}.hero2 .punch{font-size:28.06px}.hero2 .name .jp{font-size:32.94px}.hero2 .name p{font-size:21.96px}.hero2 .ans,.hero2 .name{max-width:1000.4px}.profile2 .p{font-size:23.18px}.profile2 .big{font-size:30.5px}.profile2 .core{font-size:36.6px}.profile2 .name{font-size:43.92px}.script{font-size:calc(clamp(48.8px,12.2vw,78.08px)*1.3)}.hero2 .script{font-size:calc(clamp(46.36px,12.2vw,78.08px)*1.1)}.step .en{font-size:56.12px}.pt-en{font-size:51.24px}.hero2 .script{font-size:calc(clamp(43.92px,3.9vw,58.56px)*1.35)}.step .en{font-size:51.24px}#course .script{font-size:clamp(39.04px,9.76vw,58.56px)}#course .pt-en{font-size:clamp(29.28px,7.32vw,39.04px)}.pre-voices{max-width:780.8px}.pre-voices .pv-h{font-size:17.08px}.pre-voices p{font-size:21.35px}.pre-voices p span{font-size:16.47px}.flow{max-width:683.2px}.flow li{font-size:20.74px}.flow b{font-size:26.84px}.fc-q{font-size:clamp(19.52px,5.12vw,23.18px)}.fc-sub{font-size:19.52px}.fc-note{font-size:17.08px}.fc-muted{font-size:19.52px}.fc-opt{font-size:18.3px}.star .en{font-size:20.74px}.star .ja{font-size:23.18px}.star .k{font-size:17.08px}.sample{max-width:878.4px}.sample .ask{font-size:clamp(21.96px,5.61vw,24.4px)}.flow3 div{font-size:19.52px}.fc-pages figcaption{font-size:15.86px}.fc-price{font-size:56.12px}.fc-price span{font-size:24.4px}.fc-notes{font-size:17.08px}.fc-date{font-size:clamp(78.08px,19.52vw,134.2px)}.fc-sign{font-size:21.96px}.fc-sticky .pp{font-size:17.08px}.fc-sticky .btn{font-size:19.52px}.closing .in{max-width:683.2px}#story h2{font-size:clamp(28.06px,6.83vw,37.82px)}.fc-sig{font-size:clamp(36.6px,8.54vw,51.24px)}.fc-brand{font-size:clamp(20.74px,4.88vw,24.4px)}.fc-hero h1{font-size:clamp(34.16px,9.27vw,58.56px)}.fc-hero .ans{font-size:clamp(20.74px,5.49vw,24.4px)}.fc-illust{max-width:634.4px}#entry .ph{max-width:561.2px}.fc-ladder{max-width:1220px}.fc-ladder .no{font-size:17.08px}.fc-ladder h3{font-size:clamp(21.96px,5.61vw,25.62px)}.fc-ladder .t{font-size:29.28px}.fc-ladder p{font-size:18.3px}}
+@media(min-width:1920px){body{font-size:22.1px}.pending{font-size:18.2px}.hd .hd-cta{font-size:18.2px}.hd nav{font-size:18.2px}.in{max-width:1404px}.narrow{max-width:884px}.script{font-size:clamp(52px,13vw,83.2px)}.label{font-size:18.2px}h2{font-size:clamp(32.5px,8.32vw,49.4px)}.watermark{font-size:clamp(143px,33.8vw,299px)}.big{font-size:clamp(27.3px,7.02vw,36.4px)}.btn{font-size:22.1px}.btn-note{font-size:18.2px}.hero .script{font-size:clamp(49.4px,13vw,80.6px)}.hero h1{font-size:clamp(36.4px,9.62vw,65px)}.hero .ans{font-size:clamp(23.4px,6.24vw,28.6px)}.hero .punch{font-size:clamp(26px,7.02vw,33.8px)}.hero .name .jp{font-size:clamp(28.6px,7.8vw,39px)}.hero .name p{font-size:20.8px}.reader{font-size:23.4px}.worry li{font-size:22.75px}.murmur{max-width:676px}.murmur p{font-size:clamp(23.4px,6.24vw,27.3px)}.quote{max-width:832px}.quote blockquote{font-size:clamp(23.4px,6.24vw,27.3px)}.quote figcaption{font-size:18.2px}.pillars{max-width:988px}.pillar .en{font-size:33.8px}.pillar p{font-size:24.7px}.objection{max-width:936px}.objection .q{font-size:clamp(24.7px,6.5vw,29.9px)}.core{font-size:clamp(28.6px,7.8vw,41.6px)}.future .no{font-size:44.2px}.future h3{font-size:24.7px}.future p{font-size:20.8px}.step .en{font-size:52px}.step h3{font-size:28.6px}.step p{font-size:21.45px}.step .en{font-size:44.2px}.have .num{font-size:23.4px}.have h3{font-size:26px}.have p{font-size:21.45px}.cal{font-size:clamp(26px,7.02vw,35.1px)}.voice-group{font-size:clamp(24.7px,6.5vw,29.9px)}.voice .who{font-size:31.2px}.voice .who span{font-size:18.2px}.voice .before{font-size:20.8px}.voice blockquote{font-size:23.4px}.voice .src{font-size:18.2px}.video-slots{max-width:1456px}.video-cap{font-size:18.2px}.video-sum{font-size:18.2px}.disclaimer{font-size:18.2px}.map .m{font-size:19.5px}.map h3{font-size:24.7px}.map p{font-size:20.8px}.stair .tag{font-size:18.2px}.stair h3{font-size:27.3px}.stair .price{font-size:19.5px}.stair p{font-size:21.45px}.stair li{font-size:20.15px}.stair .note{font-size:19.5px}.support .tag{font-size:18.2px}.support h3{font-size:26px}.support p{font-size:21.45px}.profile .name{font-size:clamp(33.8px,9.1vw,44.2px)}.profile .role{font-size:20.8px}.course .k{font-size:18.2px}.course .v{font-size:22.1px}.faq summary{font-size:23.4px}.faq summary::before{font-size:31.2px}.faq summary::after{font-size:33.8px}.faq .a{font-size:21.45px}footer{font-size:16.9px}body{font-size:23.4px}.strong-murmur p{font-size:clamp(24.7px,6.76vw,29.9px)}.reports li{font-size:clamp(23.4px,6.24vw,27.3px)}.hero2 .script{font-size:clamp(49.4px,13vw,83.2px)}.hero2 h1{font-size:clamp(36.4px,9.62vw,65px)}.hero2 .ans{font-size:clamp(23.4px,6.24vw,28.6px)}.hero2 .punch{font-size:clamp(26px,7.02vw,33.8px)}.hero2 .name .jp{font-size:clamp(28.6px,7.8vw,39px)}.hero2 .name p{font-size:20.8px}.hero2 h1{font-size:clamp(44.2px,4.03vw,57.2px)}.hero2 .script{font-size:clamp(52px,4.68vw,70.2px)}.hero2 .ans{font-size:24.7px}.pt-en{font-size:44.2px}.pt-name{font-size:28.6px}.pt-term{font-size:18.2px}.pt-no{font-size:26px}.pt-k{font-size:22.1px}.pt-v{font-size:19.5px}.pt-yen{font-size:clamp(52px,13vw,70.2px)}.pt-sub{font-size:18.2px}.watermark{font-size:clamp(117px,23.4vw,221px)}.split>div:not(.ph){max-width:728px}.howlist li{font-size:22.1px}.profile2-copy{max-width:832px}.profile2 .role{font-size:20.8px}.profile2 .name{font-size:clamp(33.8px,9.1vw,44.2px)}.script.sm{font-size:clamp(39px,9.1vw,54.6px)}.in.split.bigph{max-width:1664px}.split.bigph>div:not(.ph){max-width:780px}.hero2 .ans,.hero2 .name{max-width:988px}.hero2 .script{font-size:clamp(46.8px,4.16vw,62.4px)}.hero2 h1{font-size:clamp(39px,3.25vw,49.4px)}.hero2 .ans{font-size:23.4px}.hero2 .punch{font-size:27.3px}.hero2 .name .jp{font-size:31.2px}.hero2 .name p{font-size:20.8px}.profile2 .p{font-size:22.1px}.hero2 .name p{font-size:22.1px}.hero2 .name .jp{font-size:clamp(29.9px,7.8vw,36.4px)}.profile2 .p{font-size:23.4px}.profile2 .big{font-size:clamp(27.3px,7.02vw,33.8px)}.profile2 .core{font-size:clamp(31.2px,8.32vw,39px)}.hero2 .ans{font-size:26px}.hero2 .punch{font-size:29.9px}.hero2 .name .jp{font-size:35.1px}.hero2 .name p{font-size:23.4px}.hero2 .ans,.hero2 .name{max-width:1066px}.profile2 .p{font-size:24.7px}.profile2 .big{font-size:32.5px}.profile2 .core{font-size:39px}.profile2 .name{font-size:46.8px}.script{font-size:calc(clamp(52px,13vw,83.2px)*1.3)}.hero2 .script{font-size:calc(clamp(49.4px,13vw,83.2px)*1.1)}.step .en{font-size:59.8px}.pt-en{font-size:54.6px}.hero2 .script{font-size:calc(clamp(46.8px,4.16vw,62.4px)*1.35)}.step .en{font-size:54.6px}#course .script{font-size:clamp(41.6px,10.4vw,62.4px)}#course .pt-en{font-size:clamp(31.2px,7.8vw,41.6px)}.pre-voices{max-width:832px}.pre-voices .pv-h{font-size:18.2px}.pre-voices p{font-size:22.75px}.pre-voices p span{font-size:17.55px}.flow{max-width:728px}.flow li{font-size:22.1px}.flow b{font-size:28.6px}.fc-q{font-size:clamp(20.8px,5.46vw,24.7px)}.fc-sub{font-size:20.8px}.fc-note{font-size:18.2px}.fc-muted{font-size:20.8px}.fc-opt{font-size:19.5px}.star .en{font-size:22.1px}.star .ja{font-size:24.7px}.star .k{font-size:18.2px}.sample{max-width:936px}.sample .ask{font-size:clamp(23.4px,5.98vw,26px)}.flow3 div{font-size:20.8px}.fc-pages figcaption{font-size:16.9px}.fc-price{font-size:59.8px}.fc-price span{font-size:26px}.fc-notes{font-size:18.2px}.fc-date{font-size:clamp(83.2px,20.8vw,143px)}.fc-sign{font-size:23.4px}.fc-sticky .pp{font-size:18.2px}.fc-sticky .btn{font-size:20.8px}.closing .in{max-width:728px}#story h2{font-size:clamp(29.9px,7.28vw,40.3px)}.fc-sig{font-size:clamp(39px,9.1vw,54.6px)}.fc-brand{font-size:clamp(22.1px,5.2vw,26px)}.fc-hero h1{font-size:clamp(36.4px,9.88vw,62.4px)}.fc-hero .ans{font-size:clamp(22.1px,5.85vw,26px)}.fc-illust{max-width:676px}#entry .ph{max-width:598px}.fc-ladder{max-width:1300px}.fc-ladder .no{font-size:18.2px}.fc-ladder h3{font-size:clamp(23.4px,5.98vw,27.3px)}.fc-ladder .t{font-size:31.2px}.fc-ladder p{font-size:19.5px}}
+@media(min-width:2240px){body{font-size:24.65px}.pending{font-size:20.3px}.hd .hd-cta{font-size:20.3px}.hd nav{font-size:20.3px}.in{max-width:1566px}.narrow{max-width:986px}.script{font-size:clamp(58px,14.5vw,92.8px)}.label{font-size:20.3px}h2{font-size:clamp(36.25px,9.28vw,55.1px)}.watermark{font-size:clamp(159.5px,37.7vw,333.5px)}.big{font-size:clamp(30.45px,7.83vw,40.6px)}.btn{font-size:24.65px}.btn-note{font-size:20.3px}.hero .script{font-size:clamp(55.1px,14.5vw,89.9px)}.hero h1{font-size:clamp(40.6px,10.73vw,72.5px)}.hero .ans{font-size:clamp(26.1px,6.96vw,31.9px)}.hero .punch{font-size:clamp(29px,7.83vw,37.7px)}.hero .name .jp{font-size:clamp(31.9px,8.7vw,43.5px)}.hero .name p{font-size:23.2px}.reader{font-size:26.1px}.worry li{font-size:25.38px}.murmur{max-width:754px}.murmur p{font-size:clamp(26.1px,6.96vw,30.45px)}.quote{max-width:928px}.quote blockquote{font-size:clamp(26.1px,6.96vw,30.45px)}.quote figcaption{font-size:20.3px}.pillars{max-width:1102px}.pillar .en{font-size:37.7px}.pillar p{font-size:27.55px}.objection{max-width:1044px}.objection .q{font-size:clamp(27.55px,7.25vw,33.35px)}.core{font-size:clamp(31.9px,8.7vw,46.4px)}.future .no{font-size:49.3px}.future h3{font-size:27.55px}.future p{font-size:23.2px}.step .en{font-size:58px}.step h3{font-size:31.9px}.step p{font-size:23.93px}.step .en{font-size:49.3px}.have .num{font-size:26.1px}.have h3{font-size:29px}.have p{font-size:23.93px}.cal{font-size:clamp(29px,7.83vw,39.15px)}.voice-group{font-size:clamp(27.55px,7.25vw,33.35px)}.voice .who{font-size:34.8px}.voice .who span{font-size:20.3px}.voice .before{font-size:23.2px}.voice blockquote{font-size:26.1px}.voice .src{font-size:20.3px}.video-slots{max-width:1624px}.video-cap{font-size:20.3px}.video-sum{font-size:20.3px}.disclaimer{font-size:20.3px}.map .m{font-size:21.75px}.map h3{font-size:27.55px}.map p{font-size:23.2px}.stair .tag{font-size:20.3px}.stair h3{font-size:30.45px}.stair .price{font-size:21.75px}.stair p{font-size:23.93px}.stair li{font-size:22.47px}.stair .note{font-size:21.75px}.support .tag{font-size:20.3px}.support h3{font-size:29px}.support p{font-size:23.93px}.profile .name{font-size:clamp(37.7px,10.15vw,49.3px)}.profile .role{font-size:23.2px}.course .k{font-size:20.3px}.course .v{font-size:24.65px}.faq summary{font-size:26.1px}.faq summary::before{font-size:34.8px}.faq summary::after{font-size:37.7px}.faq .a{font-size:23.93px}footer{font-size:18.85px}body{font-size:26.1px}.strong-murmur p{font-size:clamp(27.55px,7.54vw,33.35px)}.reports li{font-size:clamp(26.1px,6.96vw,30.45px)}.hero2 .script{font-size:clamp(55.1px,14.5vw,92.8px)}.hero2 h1{font-size:clamp(40.6px,10.73vw,72.5px)}.hero2 .ans{font-size:clamp(26.1px,6.96vw,31.9px)}.hero2 .punch{font-size:clamp(29px,7.83vw,37.7px)}.hero2 .name .jp{font-size:clamp(31.9px,8.7vw,43.5px)}.hero2 .name p{font-size:23.2px}.hero2 h1{font-size:clamp(49.3px,4.5vw,63.8px)}.hero2 .script{font-size:clamp(58px,5.22vw,78.3px)}.hero2 .ans{font-size:27.55px}.pt-en{font-size:49.3px}.pt-name{font-size:31.9px}.pt-term{font-size:20.3px}.pt-no{font-size:29px}.pt-k{font-size:24.65px}.pt-v{font-size:21.75px}.pt-yen{font-size:clamp(58px,14.5vw,78.3px)}.pt-sub{font-size:20.3px}.watermark{font-size:clamp(130.5px,26.1vw,246.5px)}.split>div:not(.ph){max-width:812px}.howlist li{font-size:24.65px}.profile2-copy{max-width:928px}.profile2 .role{font-size:23.2px}.profile2 .name{font-size:clamp(37.7px,10.15vw,49.3px)}.script.sm{font-size:clamp(43.5px,10.15vw,60.9px)}.in.split.bigph{max-width:1856px}.split.bigph>div:not(.ph){max-width:870px}.hero2 .ans,.hero2 .name{max-width:1102px}.hero2 .script{font-size:clamp(52.2px,4.64vw,69.6px)}.hero2 h1{font-size:clamp(43.5px,3.62vw,55.1px)}.hero2 .ans{font-size:26.1px}.hero2 .punch{font-size:30.45px}.hero2 .name .jp{font-size:34.8px}.hero2 .name p{font-size:23.2px}.profile2 .p{font-size:24.65px}.hero2 .name p{font-size:24.65px}.hero2 .name .jp{font-size:clamp(33.35px,8.7vw,40.6px)}.profile2 .p{font-size:26.1px}.profile2 .big{font-size:clamp(30.45px,7.83vw,37.7px)}.profile2 .core{font-size:clamp(34.8px,9.28vw,43.5px)}.hero2 .ans{font-size:29px}.hero2 .punch{font-size:33.35px}.hero2 .name .jp{font-size:39.15px}.hero2 .name p{font-size:26.1px}.hero2 .ans,.hero2 .name{max-width:1189px}.profile2 .p{font-size:27.55px}.profile2 .big{font-size:36.25px}.profile2 .core{font-size:43.5px}.profile2 .name{font-size:52.2px}.script{font-size:calc(clamp(58px,14.5vw,92.8px)*1.3)}.hero2 .script{font-size:calc(clamp(55.1px,14.5vw,92.8px)*1.1)}.step .en{font-size:66.7px}.pt-en{font-size:60.9px}.hero2 .script{font-size:calc(clamp(52.2px,4.64vw,69.6px)*1.35)}.step .en{font-size:60.9px}#course .script{font-size:clamp(46.4px,11.6vw,69.6px)}#course .pt-en{font-size:clamp(34.8px,8.7vw,46.4px)}.pre-voices{max-width:928px}.pre-voices .pv-h{font-size:20.3px}.pre-voices p{font-size:25.38px}.pre-voices p span{font-size:19.57px}.flow{max-width:812px}.flow li{font-size:24.65px}.flow b{font-size:31.9px}.fc-q{font-size:clamp(23.2px,6.09vw,27.55px)}.fc-sub{font-size:23.2px}.fc-note{font-size:20.3px}.fc-muted{font-size:23.2px}.fc-opt{font-size:21.75px}.star .en{font-size:24.65px}.star .ja{font-size:27.55px}.star .k{font-size:20.3px}.sample{max-width:1044px}.sample .ask{font-size:clamp(26.1px,6.67vw,29px)}.flow3 div{font-size:23.2px}.fc-pages figcaption{font-size:18.85px}.fc-price{font-size:66.7px}.fc-price span{font-size:29px}.fc-notes{font-size:20.3px}.fc-date{font-size:clamp(92.8px,23.2vw,159.5px)}.fc-sign{font-size:26.1px}.fc-sticky .pp{font-size:20.3px}.fc-sticky .btn{font-size:23.2px}.closing .in{max-width:812px}#story h2{font-size:clamp(33.35px,8.12vw,44.95px)}.fc-sig{font-size:clamp(43.5px,10.15vw,60.9px)}.fc-brand{font-size:clamp(24.65px,5.8vw,29px)}.fc-hero h1{font-size:clamp(40.6px,11.02vw,69.6px)}.fc-hero .ans{font-size:clamp(24.65px,6.52vw,29px)}.fc-illust{max-width:754px}#entry .ph{max-width:667px}.fc-ladder{max-width:1450px}.fc-ladder .no{font-size:20.3px}.fc-ladder h3{font-size:clamp(26.1px,6.67vw,30.45px)}.fc-ladder .t{font-size:34.8px}.fc-ladder p{font-size:21.75px}}
+@media(min-width:2560px){body{font-size:28.05px}.pending{font-size:23.1px}.hd .hd-cta{font-size:23.1px}.hd nav{font-size:23.1px}.in{max-width:1782px}.narrow{max-width:1122px}.script{font-size:clamp(66px,16.5vw,105.6px)}.label{font-size:23.1px}h2{font-size:clamp(41.25px,10.56vw,62.7px)}.watermark{font-size:clamp(181.5px,42.9vw,379.5px)}.big{font-size:clamp(34.65px,8.91vw,46.2px)}.btn{font-size:28.05px}.btn-note{font-size:23.1px}.hero .script{font-size:clamp(62.7px,16.5vw,102.3px)}.hero h1{font-size:clamp(46.2px,12.21vw,82.5px)}.hero .ans{font-size:clamp(29.7px,7.92vw,36.3px)}.hero .punch{font-size:clamp(33px,8.91vw,42.9px)}.hero .name .jp{font-size:clamp(36.3px,9.9vw,49.5px)}.hero .name p{font-size:26.4px}.reader{font-size:29.7px}.worry li{font-size:28.88px}.murmur{max-width:858px}.murmur p{font-size:clamp(29.7px,7.92vw,34.65px)}.quote{max-width:1056px}.quote blockquote{font-size:clamp(29.7px,7.92vw,34.65px)}.quote figcaption{font-size:23.1px}.pillars{max-width:1254px}.pillar .en{font-size:42.9px}.pillar p{font-size:31.35px}.objection{max-width:1188px}.objection .q{font-size:clamp(31.35px,8.25vw,37.95px)}.core{font-size:clamp(36.3px,9.9vw,52.8px)}.future .no{font-size:56.1px}.future h3{font-size:31.35px}.future p{font-size:26.4px}.step .en{font-size:66px}.step h3{font-size:36.3px}.step p{font-size:27.22px}.step .en{font-size:56.1px}.have .num{font-size:29.7px}.have h3{font-size:33px}.have p{font-size:27.22px}.cal{font-size:clamp(33px,8.91vw,44.55px)}.voice-group{font-size:clamp(31.35px,8.25vw,37.95px)}.voice .who{font-size:39.6px}.voice .who span{font-size:23.1px}.voice .before{font-size:26.4px}.voice blockquote{font-size:29.7px}.voice .src{font-size:23.1px}.video-slots{max-width:1848px}.video-cap{font-size:23.1px}.video-sum{font-size:23.1px}.disclaimer{font-size:23.1px}.map .m{font-size:24.75px}.map h3{font-size:31.35px}.map p{font-size:26.4px}.stair .tag{font-size:23.1px}.stair h3{font-size:34.65px}.stair .price{font-size:24.75px}.stair p{font-size:27.22px}.stair li{font-size:25.57px}.stair .note{font-size:24.75px}.support .tag{font-size:23.1px}.support h3{font-size:33px}.support p{font-size:27.22px}.profile .name{font-size:clamp(42.9px,11.55vw,56.1px)}.profile .role{font-size:26.4px}.course .k{font-size:23.1px}.course .v{font-size:28.05px}.faq summary{font-size:29.7px}.faq summary::before{font-size:39.6px}.faq summary::after{font-size:42.9px}.faq .a{font-size:27.22px}footer{font-size:21.45px}body{font-size:29.7px}.strong-murmur p{font-size:clamp(31.35px,8.58vw,37.95px)}.reports li{font-size:clamp(29.7px,7.92vw,34.65px)}.hero2 .script{font-size:clamp(62.7px,16.5vw,105.6px)}.hero2 h1{font-size:clamp(46.2px,12.21vw,82.5px)}.hero2 .ans{font-size:clamp(29.7px,7.92vw,36.3px)}.hero2 .punch{font-size:clamp(33px,8.91vw,42.9px)}.hero2 .name .jp{font-size:clamp(36.3px,9.9vw,49.5px)}.hero2 .name p{font-size:26.4px}.hero2 h1{font-size:clamp(56.1px,5.12vw,72.6px)}.hero2 .script{font-size:clamp(66px,5.94vw,89.1px)}.hero2 .ans{font-size:31.35px}.pt-en{font-size:56.1px}.pt-name{font-size:36.3px}.pt-term{font-size:23.1px}.pt-no{font-size:33px}.pt-k{font-size:28.05px}.pt-v{font-size:24.75px}.pt-yen{font-size:clamp(66px,16.5vw,89.1px)}.pt-sub{font-size:23.1px}.watermark{font-size:clamp(148.5px,29.7vw,280.5px)}.split>div:not(.ph){max-width:924px}.howlist li{font-size:28.05px}.profile2-copy{max-width:1056px}.profile2 .role{font-size:26.4px}.profile2 .name{font-size:clamp(42.9px,11.55vw,56.1px)}.script.sm{font-size:clamp(49.5px,11.55vw,69.3px)}.in.split.bigph{max-width:2112px}.split.bigph>div:not(.ph){max-width:990px}.hero2 .ans,.hero2 .name{max-width:1254px}.hero2 .script{font-size:clamp(59.4px,5.28vw,79.2px)}.hero2 h1{font-size:clamp(49.5px,4.12vw,62.7px)}.hero2 .ans{font-size:29.7px}.hero2 .punch{font-size:34.65px}.hero2 .name .jp{font-size:39.6px}.hero2 .name p{font-size:26.4px}.profile2 .p{font-size:28.05px}.hero2 .name p{font-size:28.05px}.hero2 .name .jp{font-size:clamp(37.95px,9.9vw,46.2px)}.profile2 .p{font-size:29.7px}.profile2 .big{font-size:clamp(34.65px,8.91vw,42.9px)}.profile2 .core{font-size:clamp(39.6px,10.56vw,49.5px)}.hero2 .ans{font-size:33px}.hero2 .punch{font-size:37.95px}.hero2 .name .jp{font-size:44.55px}.hero2 .name p{font-size:29.7px}.hero2 .ans,.hero2 .name{max-width:1353px}.profile2 .p{font-size:31.35px}.profile2 .big{font-size:41.25px}.profile2 .core{font-size:49.5px}.profile2 .name{font-size:59.4px}.script{font-size:calc(clamp(66px,16.5vw,105.6px)*1.3)}.hero2 .script{font-size:calc(clamp(62.7px,16.5vw,105.6px)*1.1)}.step .en{font-size:75.9px}.pt-en{font-size:69.3px}.hero2 .script{font-size:calc(clamp(59.4px,5.28vw,79.2px)*1.35)}.step .en{font-size:69.3px}#course .script{font-size:clamp(52.8px,13.2vw,79.2px)}#course .pt-en{font-size:clamp(39.6px,9.9vw,52.8px)}.pre-voices{max-width:1056px}.pre-voices .pv-h{font-size:23.1px}.pre-voices p{font-size:28.88px}.pre-voices p span{font-size:22.27px}.flow{max-width:924px}.flow li{font-size:28.05px}.flow b{font-size:36.3px}.fc-q{font-size:clamp(26.4px,6.93vw,31.35px)}.fc-sub{font-size:26.4px}.fc-note{font-size:23.1px}.fc-muted{font-size:26.4px}.fc-opt{font-size:24.75px}.star .en{font-size:28.05px}.star .ja{font-size:31.35px}.star .k{font-size:23.1px}.sample{max-width:1188px}.sample .ask{font-size:clamp(29.7px,7.59vw,33px)}.flow3 div{font-size:26.4px}.fc-pages figcaption{font-size:21.45px}.fc-price{font-size:75.9px}.fc-price span{font-size:33px}.fc-notes{font-size:23.1px}.fc-date{font-size:clamp(105.6px,26.4vw,181.5px)}.fc-sign{font-size:29.7px}.fc-sticky .pp{font-size:23.1px}.fc-sticky .btn{font-size:26.4px}.closing .in{max-width:924px}#story h2{font-size:clamp(37.95px,9.24vw,51.15px)}.fc-sig{font-size:clamp(49.5px,11.55vw,69.3px)}.fc-brand{font-size:clamp(28.05px,6.6vw,33px)}.fc-hero h1{font-size:clamp(46.2px,12.54vw,79.2px)}.fc-hero .ans{font-size:clamp(28.05px,7.42vw,33px)}.fc-illust{max-width:858px}#entry .ph{max-width:759px}.fc-ladder{max-width:1650px}.fc-ladder .no{font-size:23.1px}.fc-ladder h3{font-size:clamp(29.7px,7.59vw,34.65px)}.fc-ladder .t{font-size:39.6px}.fc-ladder p{font-size:24.75px}}
+</style>
+</head>
+<body>
+<header class="hd">
+  <a class="logo" href="#"><img src="images_v3/logo.png" alt="First Class BY SEIKO MEGURO"></a>
+  <nav><a href="#ticket">最短切符とは</a><a href="#contents">中身</a><a href="#flow">お届けの<wbr>流れ</a><a href="#profile">目黒せいこ</a><a href="#faq">よく<wbr>ある<wbr>質問</a></nav>
+  <a class="hd-cta" href="#entry">申し込む</a>
+</header>
+<main>
+
+<section class="fc-hero">
+  <div class="fc-hero-ph"><img src="images_v3/hero.jpg" alt="パリのカフェでパソコンに向かう目黒せいこ"></div>
+  <div class="fc-hero-copy">
+    <p class="fc-brand">Fortune Compass</p>
+    <p class="fc-q"><jp-nw>私の<wbr>強み、</jp-nw><jp-nw>今の<wbr>人生で<wbr>活かせている？</jp-nw></p>
+    <h1><span class="ku"><jp-nw>あなたの<wbr>弱点は、</jp-nw></span><span class="ku">幸せの<wbr>最短切符でした。</span></h1>
+    <p class="fc-sig">by Seiko Meguro</p>
+    <p class="ans">新しい<wbr>役割、<wbr>独立、<wbr>暮らしの<wbr>節目に。<wbr>5つの<wbr>星から<wbr>読む、<b><jp-nw>あなたの<wbr>強みと、</jp-nw><jp-nw>その<wbr>強みを<wbr>もっと<wbr>活か<wbr>すための<wbr>ヒント</jp-nw></b>、<wbr>これからの<wbr>12か月の<wbr>流れを、<wbr>一冊に。</p>
+    <p class="fc-sub">仕事、<wbr>金運、<wbr>人間関係、<wbr>健康。<wbr>いちばん知りたい<wbr>テーマを<wbr>ひとつ<wbr>選んでください。<wbr>生年月<wbr>日から、<wbr>その<wbr>テーマであなたの星を<wbr>読んだ<wbr>鑑定の<wbr>ページを<wbr>お入れします。</p>
+    <div class="btn-wrap fc-btns"><a class="btn" href="#entry">私の<wbr> Fortune Compass を<wbr>申し込む</a><a class="btn btn-ghost" href="#sample">見本を<wbr>見る</a></div>
+    <p class="btn-note">9,800円<wbr>（税込）<wbr>｜あなただけの<wbr>PDFレポート・23ページ前後<br><jp-nw>お支払いの<wbr>確認後、</jp-nw><jp-nw>2週間以内に<wbr>メールで<wbr>お届け</jp-nw></p>
+  </div>
+</section>
+
+<section class="sec bg-soft" id="worry">
+  <span class="watermark wm-tr">Your turn</span>
+  <div class="in narrow">
+    <p class="label center">For your turning point</p>
+    <h2 class="center">こんな<wbr>場面に</h2>
+    <ul class="worry">
+      <li>新しい<wbr>役割を<wbr>任された<wbr>とき。</li>
+      <li>独立や<wbr>起業が、<wbr>頭から<wbr>離れなくなった<wbr>とき。</li>
+      <li>子どもが<wbr>巣立って、<wbr>自分の<wbr>時間が<wbr>戻ってきた<wbr>とき。</li>
+    </ul>
+    <p class="p center">人生が<wbr>動く<wbr>場面に<wbr>立つと、<wbr>ふと、<wbr>手が<wbr>止まる<wbr>ことがあります。</p>
+    <div class="murmur center">
+      <p>私の<wbr>強みは、<wbr>何だろう。</p>
+      <p>それは<wbr>今の<wbr>仕事や<wbr>暮らしで、<wbr>ちゃんと<wbr>活かされているのかな。</p>
+      <p>次の<wbr>選択に、<wbr>どう<wbr>使えば<wbr>いいんだろう。</p>
+    </div>
+    <p class="p">ここに<wbr>自分の<wbr>答えが<wbr>ないまま<wbr>選ぶと、<wbr>人の<wbr>正解や、<wbr>その<wbr>ときの<wbr>空気で、<wbr>次の<wbr>何年かを<wbr>決める<wbr>ことになります。</p>
+    <p class="big center fc-strong" style="margin-top:30px"><strong>それは、<wbr>もの<wbr>すごくもったいない<wbr>ことです。</strong></p>
+  </div>
+</section>
+
+<section class="sec bg-bord" id="ticket">
+  <span class="watermark wm-tl">Fortune</span>
+  <div class="in">
+    <div class="center">
+      <img class="fc-ic" src="images_v3/icon_shine2.png" alt=""><p class="script">The shortest ticket</p>
+      <h2><jp-nw>弱点は、</jp-nw><jp-nw>直すもの？</jp-nw></h2>
+    </div>
+    <div class="split wide" style="margin-top:44px">
+      <div>
+        <p class="p">気学では、<wbr>生まれた<wbr>年と<wbr>月から、<wbr>あなたの星を<wbr>読みます。<wbr>Fortune Compass で<wbr>読むのは<wbr>5つ。</p>
+        <p class="p">そのうち4つは、<wbr>あなたが<wbr>生まれ<wbr>持っている力。<wbr>つまり、<wbr>強みです。<wbr>重ねて<wbr>読むと、<wbr>同じ<wbr>一人の<wbr>中の、<wbr>ちがう<wbr>顔が<wbr>見えてきます。<wbr>私なら、<wbr>見極めて<wbr>決める<wbr>九紫、<wbr>始める<wbr>三碧、<wbr>コツコツ育てる<wbr>二黒、<wbr>品格と<wbr>責任の<wbr>六白。</p>
+        <p class="p">残りの<wbr>1つは、<wbr>あなたが<wbr>持っていない<wbr>性質。<wbr>だから、<wbr>弱点に<wbr>見えます。</p>
+        <p class="p"><jp-nw>でも<wbr>気学では、</jp-nw><jp-nw>この<wbr>星は、</jp-nw><strong><jp-nw>意識して<wbr>取り<wbr>入れる<wbr>ほど、</jp-nw><jp-nw>自分の<wbr>強みが<wbr>活きて、</jp-nw><jp-nw>流れが<wbr>よくなる<wbr>星</jp-nw></strong>と<wbr>読みます。<wbr>私は<wbr>これを<wbr>「幸せの<wbr>最短切符」と<wbr>呼んでいます。</p>
+        <p class="big" style="margin-top:28px">方<wbr>角の<wbr>話では<wbr>ありません。<br>生き方の<wbr>話です。</p>
+      </div>
+      <div>
+        <div class="stars5">
+          <div class="star"><span class="en">Year</span><span class="ja">生まれた<wbr>年の<wbr>星</span><span class="k">本命星</span></div>
+          <div class="star"><span class="en">Month</span><span class="ja">生まれた<wbr>月の<wbr>星</span><span class="k">月命星</span></div>
+          <div class="star"><span class="en">Stage</span><span class="ja">舞台</span><span class="k">同会</span></div>
+          <div class="star"><span class="en">Potential</span><span class="ja">潜在能力</span><span class="k">傾斜</span></div>
+          <div class="star key"><span class="en">Shortest ticket</span><span class="ja">幸せの<wbr>最短切符</span><span class="k">最大吉方</span></div>
+        </div>
+        <p class="fc-note">はじめの<wbr>4つが、<wbr>あなたの<wbr>強み。<wbr>最後の<wbr>1つが、<wbr>取りに<wbr>いく<wbr>ほど<wbr>流れが<wbr>よくなる<wbr>星です。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec bg-beige" id="story">
+  <span class="watermark wm-tr">My story</span>
+  <div class="in">
+    <div class="split wide">
+      <div class="ph tall"><img src="images_v3/story.jpg" alt="パリのホテルでくつろぐ目黒せいこ"></div>
+      <div>
+        <p class="script">My story</p>
+        <h2><span class="ku"><jp-nw>一人で<wbr>先に<wbr>行ってしまう<wbr>私が、</jp-nw></span><span class="ku">チームを<wbr>まとめられた<wbr>理由</span></h2>
+        <p class="p">以前、<wbr>年齢も<wbr>仕事も<wbr>考え方もばらばらの<wbr>人た<wbr>ちが集まる<wbr>会で、<wbr>まとめる<wbr>立場に<wbr>なったことがあります。</p>
+        <p class="p">私は<wbr>九紫火星。<wbr>見極めるのも、<wbr>決めるのも、<wbr>走り出すのも<wbr>速い星です。<wbr>放っておくと、<wbr>一人で<wbr>先に<wbr>行ってしまいます。</p>
+        <p class="p">この<wbr>ときは、<wbr>自分の<wbr>進め方を<wbr>変えました。<wbr>決める<wbr>前に、<wbr>一人<wbr>ひとりの<wbr>ところへ<wbr>先に<wbr>話を<wbr>しに<wbr>行く。<wbr>根回しです。<wbr>一人で<wbr>決めて<wbr>走るのとは、<wbr>まるで<wbr>逆の<wbr>やり方でした。</p>
+        <p class="p">メンバーの<wbr>星も<wbr>見て、<wbr>この<wbr>人は<wbr>ここで<wbr>力が<wbr>出る、<wbr>この<wbr>人には<wbr>この<wbr>役割が<wbr>合う、と<wbr>考え、<wbr>動く<wbr>タイミングも<wbr>合わせました。</p>
+        <p class="p"><jp-nw>すると、</jp-nw><jp-nw>会が<wbr>だんだんまと<wbr>まっていって、</jp-nw><strong>目標と<wbr>していた<wbr>ことを、<wbr>達成できたんです。</strong></p>
+        <figure class="quote"><blockquote>私の<wbr>最短切符は、<wbr>四緑木星。<br>整える、<wbr>つなぐ、<wbr>調和する<wbr>星です。</blockquote></figure>
+        <p class="p">いちばん苦手で、<wbr>放っておくと<wbr>後回しに<wbr>してしまう<wbr>こと。<wbr>そこを<wbr>取りに<wbr>いった<wbr>ときに、<wbr>物事が<wbr>動いていました。</p>
+        <p class="p">CAだったころも、<wbr>今の<wbr>仕事でも、<wbr>チームが<wbr>ひとつに<wbr>まと<wbr>まったのは、<wbr>いつも<wbr>同じ<wbr>とき。<wbr>自分の<wbr>火で<wbr>突っ走るのを<wbr>やめて、<wbr>整えて、<wbr>つないだときでした。</p>
+        <p class="p">気学では、<wbr>木は<wbr>火を<wbr>大きく<wbr>すると<wbr>読みます。<wbr>弱点だと<wbr>思っていた<wbr>ものは、<strong>私の<wbr>火を<wbr>大きくしてくれる<wbr>燃料だったんです。</strong></p>
+        <p class="big" style="margin-top:26px">あなたの<wbr>最短切符は、<wbr>どの<wbr>星でしょう。</p>
+        <div class="btn-wrap" style="text-align:left"><a class="btn" href="#entry">私の<wbr> Fortune Compass を<wbr>申し込む</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec bg-white" id="future">
+  <div class="in">
+    <div class="center">
+      <p class="script">What changes</p>
+      <h2><span class="ku"><jp-nw>一冊が<wbr>手元に<wbr>あると、</jp-nw></span><span class="ku"><jp-nw>選ぶ<wbr>ときが、</jp-nw><jp-nw>こう<wbr>変わります</jp-nw></span></h2>
+    </div>
+    <div class="fc-illust"><img src="images_v3/illust.jpg" alt="パリの暮らしを描いたイラスト"></div>
+    <ul class="future narrow">
+      <li><span class="no">01</span><h3>新しい<wbr>話が<wbr>来た夜に。</h3><p>受けるか<wbr>どうかを、<wbr>自分の<wbr>強みに<wbr>照らして<wbr>考えられます。<wbr>あちこちに<wbr>聞いて<wbr>回って、<wbr>人の<wbr>意見で<wbr>頭が<wbr>いっぱいに<wbr>なることが<wbr>減ります。</p></li>
+      <li><span class="no">02</span><h3>手帳に<wbr>予定を<wbr>書き入れる<wbr>前に。</h3><p>12か<wbr>月マップを<wbr>開いて、<wbr>始めたい<wbr>ことを<wbr>「動く<wbr>月」に、<wbr>整えたい<wbr>ことを<wbr>「整える<wbr>月」に<wbr>書き込めます。</p></li>
+      <li><span class="no">03</span><h3>苦手で<wbr>避けてきたことに。</h3><p>それが<wbr>自分の<wbr>最短切符だと<wbr>分かると、<wbr>今年は<wbr>自分から<wbr>手を<wbr>伸ばしてみよう、と<wbr>思えます。</p></li>
+      <li><span class="no">04</span><h3>大きな<wbr>決断の<wbr>前に。</h3><p>方<wbr>位や<wbr>時期、<wbr>ご家族の<wbr>ことのように、<wbr>事情で<wbr>答えが<wbr>変わる<wbr>ことは、<wbr>個別鑑定と<wbr>いう<wbr>次の<wbr>場所が<wbr>あると<wbr>分かっています。</p></li>
+    </ul>
+    <p class="cal">自分の<wbr>人生を、<wbr>自分で<wbr>選ぶための<wbr>一冊です。</p>
+  </div>
+</section>
+
+<div class="photo-wide"><img src="images_v3/wide.jpg" alt="パリのホテルの一室"></div>
+
+<section class="sec bg-blue" id="sample">
+  <div class="in">
+    <div class="center">
+      <p class="script">Why Fortune Compass</p>
+      <h2><span class="ku"><jp-nw>AIも、</jp-nw><jp-nw>無料の<wbr>診断も、</jp-nw></span><span class="ku">星の<wbr>意味は<wbr>教えてくれます</span></h2>
+    </div>
+    <div class="narrow">
+      <p class="p">今は、<wbr>AIや<wbr>無料の<wbr>診断で、<wbr>星の<wbr>意味は<wbr>すぐに<wbr>出てきます。<wbr>でも<strong>「じゃあ、<wbr>私の<wbr>場合は<wbr>どうする？」までは、<wbr>決めてくれません。</strong></p>
+      <p class="p">Fortune Compass は、<wbr>5つの<wbr>星を<wbr>ばらばらに<wbr>せず、<wbr>一人の<wbr>人と<wbr>して、<wbr>ひとつに<wbr>つなげて<wbr>読みます。<wbr>そこに、<wbr>お申込みの<wbr>ときに<wbr>選んでいただく<wbr>「今の<wbr>あなたの<wbr>場面」と<wbr>「いちばん知りたい<wbr>テーマ」を<wbr>重ねます。<wbr>読んだ<wbr>あとに<wbr>残るのは、<wbr>次に<wbr>何を<wbr>選ぶかの<wbr>基準です。</p>
+      <p class="p"><jp-nw>もう<wbr>ひとつ、</jp-nw><jp-nw>私の<wbr>読み方には、</jp-nw><strong>脳科学を<wbr>もとに<wbr>した<wbr>コーチング</strong>が<wbr>入っています。<wbr>星で<wbr>「持っている<wbr>力」が<wbr>分かっても、<wbr>分かっただけでは、<wbr>毎日は<wbr>なかなか<wbr>変わりません。<wbr>慣れた<wbr>やり方に<wbr>戻りやすいのは、<wbr>脳の<wbr>自然な<wbr>働きだからです。<wbr>だから<wbr> Fortune Compass では、<wbr>強みと<wbr>最短切符を、<strong>あなたが<wbr>明日から<wbr>選べる<wbr>小さな<wbr>一歩の<wbr>言葉</strong>にまで<wbr>落と<wbr>してお渡しします。</p>
+      <p class="p">Fortune Compass は、<wbr>その<wbr>「私の<wbr>場合」を、<wbr>目黒せい<wbr>この<wbr>気学の<wbr>読み方で<wbr>一冊に<wbr>した<wbr>ものです。</p>
+    </div>
+    <div class="sample">
+      <p class="label"><jp-nw>Sample ― 仕事で<wbr>読む、</jp-nw><jp-nw>あなたの<wbr>星</jp-nw></p>
+      <p class="ask">見本 花子さん<wbr>（四緑木星・<wbr>一白<wbr>水星）<wbr>　テーマ：仕事</p>
+      <div class="flow3">
+        <div><b>向いている<wbr>役割</b>人と<wbr>人の<wbr>あいだに<wbr>立って、<wbr>話を<wbr>まとめる役。<wbr>積み上げたやり方を、<wbr>後に<wbr>続く<wbr>人に<wbr>教える役。</div>
+        <div><b>つまずきやすい<wbr>ところ</b>全員の<wbr>気持ちを<wbr>くみ取ろうと<wbr>して、<wbr>決めるべき<wbr>ところで<wbr>決めきれない。<wbr>そこが、<wbr>最短切符の<wbr>出番です。</div>
+        <div><b>特に<wbr>今年は</b>2027年は、<wbr>星が<wbr>「光を<wbr>放つ」位置に<wbr>入る年。<wbr>裏方で<wbr>つない<wbr>できたことが<wbr>評価され、<wbr>役割が<wbr>上がる<wbr>話が<wbr>届きやすい年です。</div>
+      </div>
+      <div class="fc-pages">
+        <figure><img src="images_v3/sample_cover.jpg" alt="表紙"><figcaption>表紙</figcaption></figure>
+        <figure><img src="images_v3/sample_map.jpg" alt="5つの星の地図"><figcaption>5つの<wbr>星の<wbr>地図</figcaption></figure>
+        <figure><img src="images_v3/sample_ticket.jpg" alt="幸せの最短切符"><figcaption>幸せの<wbr>最短切符</figcaption></figure>
+        <figure><img src="images_v3/sample_theme.jpg" alt="テーマで読む"><figcaption>テーマで<wbr>読む</figcaption></figure>
+        <figure><img src="images_v3/sample_season.jpg" alt="季節の鑑定"><figcaption>季節の<wbr>鑑定</figcaption></figure>
+      </div>
+      <p class="fc-note">架<wbr>空の<wbr>方<wbr>（見本 花子さん）で<wbr>お作りした<wbr>見本です。<wbr>実際は、<wbr>あなたの<wbr>生年月日と、<wbr>選んでいただいた<wbr>テーマに<wbr>合わせてお作りします。</p>
+    </div>
+    <div class="btn-wrap"><a class="btn btn-ghost" href="images_v3/FortuneCompass_sample.pdf" target="_blank" rel="noopener">見本の<wbr>一冊を<wbr>見る<wbr>（PDF）</a></div>
+  </div>
+</section>
+
+<section class="sec bg-white" id="contents">
+  <span class="watermark wm-tr">Contents</span>
+  <div class="in">
+    <div class="center">
+      <img class="fc-ic" src="images_v3/icon_note.png" alt=""><p class="script">What you will have</p>
+      <h2>Fortune Compass に<wbr>入っている<wbr>もの</h2>
+    </div>
+    <div class="have">
+      <div class="item"><p class="num">01</p><h3>5つの<wbr>星の<wbr>地図</h3><p>生まれた<wbr>年の<wbr>星、<wbr>生まれた<wbr>月の<wbr>星、<wbr>舞台、<wbr>潜在能力、<wbr>幸せの<wbr>最短切符。<wbr>5つの<wbr>星と、<wbr>その<wbr>関係を<wbr>1枚に。</p></div>
+      <div class="item"><p class="num">02</p><h3>星ごとの<wbr>鑑定</h3><p>生まれた<wbr>年の<wbr>星・生まれた<wbr>月の<wbr>星・舞台を<wbr>1ペー<wbr>ジずつ。<wbr>性質、<wbr>強み、<wbr>出すぎると<wbr>弱みに<wbr>なる<wbr>ところ、<wbr>まわりから<wbr>見た<wbr>あなた。</p></div>
+      <div class="item"><p class="num">03</p><h3>潜在能力</h3><p>内に<wbr>眠っている<wbr>力と、<wbr>それを<wbr>目覚めさせる<wbr>動き方。</p></div>
+      <div class="item"><p class="num">04</p><h3><jp-nw>あなたの<wbr>弱点は、</jp-nw><jp-nw>幸せの<wbr>最短切符</jp-nw></h3><p>あなたが<wbr>持っていない<wbr>性質と、<wbr>それを<wbr>取りに<wbr>いく<wbr>3つの<wbr>小さな<wbr>こと。</p></div>
+      <div class="item"><p class="num">05</p><h3>特に<wbr>今年は</h3><p>どの<wbr>星の<wbr>ページにも、<wbr>今年の<wbr>活かし方を。<wbr>あなたの<wbr>星が<wbr>今年いる<wbr>位置と、<wbr>今年の<wbr>ことばも。</p></div>
+      <div class="item"><p class="num">06</p><h3><jp-nw>テーマで<wbr>読む、</jp-nw><jp-nw>あなたの<wbr>星</jp-nw></h3><p>仕事、<wbr>金運、<wbr>人間関係、<wbr>健康から<wbr>選んだ<wbr>テーマで。<wbr>向いている<wbr>こと、<wbr>つまずきやすい<wbr>ところ、<wbr>動くなら、<wbr>この<wbr>3つの月。</p></div>
+      <div class="item"><p class="num">07</p><h3>強みの<wbr>活かし方</h3><p>その<wbr>強み、<wbr>今の<wbr>人生で<wbr>活かされている？<wbr> 仕事、<wbr>お金、<wbr>人との<wbr>こと、からだと<wbr>暮らしで、<wbr>伸びる<wbr>使い方と<wbr>崩れやすい<wbr>使い方。</p></div>
+      <div class="item"><p class="num">08</p><h3>これからの<wbr>12か<wbr>月</h3><p>動く<wbr>月、<wbr>整える<wbr>月、<wbr>仕込む月。<wbr>12か<wbr>月マップと、<wbr>始める<wbr>・<wbr>決める<wbr>・やめる<wbr>・<wbr>伝えるのに<wbr>向く<wbr>時期。</p></div>
+      <div class="item"><p class="num">09</p><h3>季節の<wbr>鑑定</h3><p>立春、<wbr>春分、<wbr>夏至、<wbr>秋分、<wbr>冬至。<wbr>節目ごとの<wbr>流れと、<wbr>意識する<wbr>こと、<wbr>気を<wbr>つける<wbr>こと。<wbr>その<wbr>日に<wbr>読み返して、<wbr>ふりか<wbr>えりも<wbr>書き込めます。</p></div>
+      <div class="item"><p class="num">10</p><h3>次の<wbr>一歩を<wbr>決める<wbr>ページ</h3><p>脳科学コーチングの<wbr>考え方で、<wbr>分かった<wbr>ことを<wbr>「明日から<wbr>やる<wbr>一つ」の<wbr>言葉に<wbr>する<wbr>ページ。</p></div>
+      <div class="item fc-wide"><p class="num">11</p><h3><jp-nw>この<wbr>一冊を、</jp-nw><jp-nw>もっと<wbr>深く<wbr>使う<wbr>ために</jp-nw></h3><p>住まいと<wbr>方位、<wbr>日取り、<wbr>大切な<wbr>人の星。<wbr>あなたの<wbr>地図に<wbr>具体的な<wbr>条件を<wbr>重ねて、<wbr>もう<wbr>一段<wbr>細かく<wbr>決めたい<wbr>ときの<wbr>ご案内も<wbr>添えています。</p></div>
+    </div>
+    <p class="cal" style="font-size:clamp(18px,4.6vw,22px)">スマホでも<wbr>パソコンでも<wbr>読めて、<wbr>印刷すれば、<wbr>書き込みながら<wbr>使えます。</p>
+  </div>
+</section>
+
+<section class="sec bg-soft" id="flow">
+  <div class="in">
+    <div class="center">
+      <img class="fc-ic" src="images_v3/icon_pen.png" alt=""><p class="script">Made for you</p>
+      <h2><span class="ku"><jp-nw>あなたの<wbr>今に<wbr>合わせて、</jp-nw></span><span class="ku">お一人<wbr>ずつ<wbr>お作りします</span></h2>
+    </div>
+    <div class="narrow">
+      <p class="p">生年月<wbr>日から、<wbr>目黒せい<wbr>この<wbr>気学の<wbr>読み方で、<wbr>鑑定書のように<wbr>お一人<wbr>ずつ<wbr>お作りします。</p>
+      <p class="p">お申込みの<wbr>ときに、<wbr>2つ<wbr>伺います。<wbr>いま、<wbr>いちばん聞いてみたいことが<wbr>あれば、<wbr>それも<wbr>書いてください<wbr>（任意）。<wbr>お作りする<wbr>ときの<wbr>参考にします。</p>
+    </div>
+    <div class="course narrow qs">
+      <div class="r"><p class="k">Q1</p><p class="v"><strong>今の<wbr>あなたの<wbr>場面</strong><br><span class="fc-opt">新しい<wbr>役割や<wbr>立場を<wbr>任された<wbr>／独立・起業を<wbr>考えている<wbr>／働き方を<wbr>変えたい<wbr>／暮らしや<wbr>家族の<wbr>節目に<wbr>いる<wbr>／このままで<wbr>いいのか<wbr>立ち止まっている</span></p></div>
+      <div class="r"><p class="k">Q2</p><p class="v"><strong><jp-nw>いちばん知りたい<wbr>テーマを、</jp-nw><jp-nw>ひとつ</jp-nw></strong><br><span class="fc-opt">仕事／金運／人間関係<wbr>／健康</span></p></div>
+      <div class="r"><p class="k">Q3</p><p class="v"><strong><jp-nw>いま、</jp-nw><jp-nw>いちばん聞いてみたい<wbr>こと</jp-nw></strong><br><span class="fc-opt"><jp-nw>（任意）<wbr>お悩みや、</jp-nw><jp-nw>迷っている<wbr>こと</jp-nw></span></p></div>
+    </div>
+    <h3 class="center" style="margin-top:64px;font-size:22px">お届けまでの<wbr>流れ</h3>
+    <div class="map narrow">
+      <div class="row"><p class="m">STEP 1</p><h3><jp-nw>お申込みフォームに、</jp-nw><jp-nw>生年月日と<wbr>2つの<wbr>質問を<wbr>入力</jp-nw></h3></div>
+      <div class="row"><p class="m">STEP 2</p><h3>PayPalで<wbr>お支払い</h3><p>ここで<wbr>お申込み完了です。</p></div>
+      <div class="row"><p class="m">STEP 3</p><h3>あなたの<wbr>一冊を<wbr>お作りします</h3><p>目黒せい<wbr>この<wbr>気学の<wbr>読み方で、<wbr>お一人<wbr>ずつ<wbr>お作りします。</p></div>
+      <div class="row"><p class="m">STEP 4</p><h3>2週間以内に<wbr>メールで<wbr>お届け</h3><p>お支払いの<wbr>確認後、<wbr>2週間以内に<wbr>お届けします。</p></div>
+      <div class="row"><p class="m">STEP 5</p><h3>手元で<wbr>使う</h3><p>強みの<wbr>ページは<wbr>ずっと、<wbr>運の<wbr>流れは<wbr>お届けの<wbr>翌月から<wbr>12か<wbr>月分。</p></div>
+    </div>
+    <p class="p narrow fc-muted">た<wbr>とえば<wbr>1月中に<wbr>お届けした方は、<wbr>2月から<wbr>翌年1月までの<wbr>12か月。<wbr>いつ<wbr>お申込みいただいても、<wbr>そこからの<wbr>一年に<wbr>使えます。</p>
+  </div>
+</section>
+
+<section class="sec bg-white" id="profile">
+  <span class="watermark wm-tl">Seiko</span>
+  <div class="in">
+    <div class="split">
+      <div class="ph tall"><img src="images_v3/profile.jpg" alt="目黒せいこ"></div>
+      <div>
+        <img class="fc-ic" style="margin:0 0 6px" src="images_v3/icon_crown.png" alt=""><p class="label">First Class Life Designer</p>
+        <h2>目黒せいこ</h2>
+        <p class="p">10歳で<wbr>CAを<wbr>目指し、<wbr>JALの<wbr>客室乗務員と<wbr>して<wbr>通算23年、<wbr>空の<wbr>上で<wbr>お客様と<wbr>向き合ってきました。</p>
+        <p class="p">2014年に<wbr>潜在意識セラピストと<wbr>して<wbr>認定を<wbr>受け、<wbr>いまは<wbr>気学を<wbr>軸に、<wbr>講座と<wbr>個別鑑定で、<wbr>人生が<wbr>動く<wbr>場面に<wbr>いる方と<wbr>一緒に、<wbr>次の<wbr>選択を<wbr>整えています。</p>
+        <p class="p">鑑定に、<wbr>脳科学を<wbr>もとに<wbr>した<wbr>コーチングを<wbr>重ねているのが、<wbr>私の<wbr>読み方の<wbr>特徴です。<wbr>星で<wbr>見えた<wbr>力を、<strong><jp-nw>実際の<wbr>選択と、</jp-nw><jp-nw>毎日の<wbr>習慣にまで<wbr>落とすところまで</jp-nw></strong>、<wbr>一緒に<wbr>考えます。</p>
+        <p class="p">私自身、<wbr>毎年、<wbr>手帳に<wbr>予定を<wbr>書き入れる<wbr>前に、<wbr>その年の<wbr>運の<wbr>流れを<wbr>先に<wbr>見ています。</p>
+        <p class="p">個別鑑定には、<wbr>経営者の<wbr>方からの<wbr>ご相談も<wbr>届きます。<wbr>ある方は、<wbr>新しく<wbr>一緒に<wbr>仕事を<wbr>する方との<wbr>相性を、<wbr>まず<wbr>ご自身で<wbr>ChatGPTで<wbr>調べてから、<wbr>詳しい<wbr>ところを<wbr>私に、と<wbr>ご依頼くださいました。<wbr>その方は、<wbr>私の<wbr>9年周期の<wbr>話で<wbr>ご自分の<wbr>これまでを<wbr>振り返り、<wbr>翌年からの<wbr>会社の<wbr>流れも<wbr>ご相談くださいました。<strong>調べられる<wbr>ことが<wbr>増える<wbr>ほど、<wbr>最後に<wbr>「私の<wbr>場合」を<wbr>一緒に<wbr>見る<wbr>人が<wbr>要るんだと<wbr>感じています。</strong></p>
+        <p class="p">Fortune Compass は、<wbr>私が<wbr>自分の<wbr>ために<wbr>続けてきた<wbr>この<wbr>習慣を、<wbr>あなたの星で<wbr>一冊に<wbr>した<wbr>ものです。</p>
+        <div class="fc-prof2"><img src="images_v3/profile2.jpg" alt="パリで個別鑑定をする目黒せいこ"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec bg-beige" id="course">
+  <div class="in">
+    <div class="center">
+      <p class="script">Information</p>
+      <h2>ご案内</h2>
+    </div>
+    <div class="course narrow">
+      <div class="r"><p class="k">商品</p><p class="v">Fortune Compass</p></div>
+      <div class="r"><p class="k">形式</p><p class="v"><jp-nw>PDF・23ページ前後<wbr>（スマホ・<wbr>パソコンで<wbr>読めて、</jp-nw><jp-nw>印刷して<wbr>書き込めます）</jp-nw></p></div>
+      <div class="r"><p class="k">読み方</p><p class="v">星ごとの<wbr>鑑定と<wbr>活かし方は、<wbr>ずっと<wbr>使えます。<wbr>運の<wbr>流れと<wbr>季節の<wbr>鑑定は、<wbr>お届けの<wbr>翌月から<wbr>12か<wbr>月分です</p></div>
+      <div class="r"><p class="k">お届け</p><p class="v"><jp-nw>お支払いの<wbr>確認後、</jp-nw><jp-nw>2週間以内に<wbr>メールで<wbr>お届けします</jp-nw></p></div>
+      <div class="r"><p class="k">お支払い</p><p class="v">PayPal<wbr>（クレジットカードも<wbr>お使いいただけます）</p></div>
+      <div class="pt-price"><p class="k" style="font-family:var(--sans);font-size:14px;letter-spacing:.14em;color:var(--script-c)">価格<wbr>（税込）</p><p class="fc-price">9,800<span>円</span></p></div>
+    </div>
+    <div class="narrow fc-notes">
+      <p>※方<wbr>位<wbr>（吉方<wbr>位）は、<wbr>住まいや<wbr>行き先に<wbr>よって<wbr>答えが<wbr>変わる<wbr>ため、<wbr>この<wbr>レポートには<wbr>入れていません。<wbr>個別鑑定で<wbr>承っています。</p>
+      <p>※お一人<wbr>ずつ<wbr>お作りする<wbr>ため、<wbr>お申込み後の<wbr>キャンセル・<wbr>ご返金は<wbr>お受けしておりません。</p>
+    </div>
+    <div class="btn-wrap"><a class="btn" href="https://76auto.biz/firstclas/registp/compass2027.htm">私の<wbr> Fortune Compass を<wbr>申し込む</a></div>
+  </div>
+</section>
+
+<section class="sec bg-bord center" id="risshun">
+  <span class="watermark wm-tr">Spring</span>
+  <div class="in narrow">
+    <p class="fc-date">2.4</p>
+    <h2><span class="ku"><jp-nw>気学の<wbr>一年は、</jp-nw></span><span class="ku">立春から<wbr>始まります</span></h2>
+    <p class="p">2027年の<wbr>立春は、<wbr>2月4日。</p>
+    <div class="objection">
+      <p class="label">Gift ― until Feb. 3</p>
+      <p class="q" style="margin-top:8px"><jp-nw>最短切符の<wbr>星の、</jp-nw><jp-nw>スマホ待ち受け壁紙</jp-nw></p>
+      <p class="p" style="text-align:left">2月3日<wbr>（節分）までに<wbr>お支払いが<wbr>済んだ方には、<wbr>あなたの<wbr>最短切符の<wbr>星を<wbr>描いた、<wbr>スマホの<wbr>待ち受け壁紙を<wbr>おつけします。<wbr>迷った<wbr>朝、<wbr>スマホを<wbr>開く<wbr>たびに<wbr>目に<wbr>入る<wbr>1枚です。</p>
+    </div>
+    <p class="core" style="font-size:clamp(20px,5.2vw,27px);line-height:1.9">自分の<wbr>強みを<wbr>知らずに<wbr>走る<wbr>一年と、<wbr>知ったうえで<wbr>選ぶ<wbr>一年。<br>一年後に<wbr>立っている<wbr>場所は、<wbr>まるで<wbr>違います。</p>
+    <div class="btn-wrap"><a class="btn" href="https://76auto.biz/firstclas/registp/compass2027.htm">私の<wbr> Fortune Compass を<wbr>申し込む</a><p class="btn-note">9,800円<wbr>（税込）<wbr>｜PayPal<wbr>（クレジットカード可）</p></div>
+  </div>
+</section>
+
+<section class="sec bg-white" id="faq">
+  <div class="in narrow">
+    <div class="center">
+      <p class="script">Q &amp; A</p>
+      <h2>よく<wbr>ある<wbr>ご質問</h2>
+    </div>
+    <div class="faq">
+      <details><summary><jp-nw>ほかの<wbr>気学の<wbr>鑑定と、</jp-nw><jp-nw>何が<wbr>違いますか？</jp-nw></summary><div class="a">星を<wbr>読むだけで<wbr>終わらず、<wbr>脳科学を<wbr>もとに<wbr>した<wbr>コーチングの<wbr>考え方で、<wbr>「では、<wbr>明日から<wbr>何を<wbr>選ぶか」まで<wbr>言葉に<wbr>する<wbr>ところです。<wbr>分かっただけでは<wbr>戻りやすいのが<wbr>人の<wbr>脳なので、<wbr>読んだ<wbr>あとに<wbr>動ける<wbr>形で<wbr>お渡しします。</div></details>
+      <details><summary>当たりますか？<wbr> 占いは<wbr>あまり<wbr>得意ではないのですが。</summary><div class="a">気学は、<wbr>生まれた<wbr>年と<wbr>月から、<wbr>その<wbr>人の<wbr>性質と<wbr>流れを<wbr>読むものです。<wbr>Fortune Compass は、<wbr>言い<wbr>当てることより、<wbr>生まれ<wbr>持っている<wbr>力と、<wbr>取りに<wbr>いくと<wbr>流れが<wbr>よくなる<wbr>ものを<wbr>言葉に<wbr>して、<wbr>次の<wbr>選択に<wbr>使っていただく<wbr>ことに<wbr>重きを<wbr>置いています。<wbr>選ぶのは、<wbr>いつも<wbr>あなたです。</div></details>
+      <details><summary>生まれた<wbr>時刻が<wbr>わかりません。</summary><div class="a">生年月日だけで<wbr>お作りできます。<wbr>月の<wbr>変わり目<wbr>（節入り）の<wbr>前後に<wbr>お生まれの<wbr>方は、<wbr>わかる<wbr>範囲で<wbr>時刻を<wbr>お書きください。</div></details>
+<details><summary><jp-nw>テーマは、</jp-nw><jp-nw>どれを<wbr>選べばいいですか？</jp-nw></summary><div class="a">いま、<wbr>いちばん気に<wbr>なっている<wbr>ことに<wbr>近い<wbr>ものを<wbr>ひとつ。<wbr>迷ったら、<wbr>これからの<wbr>一年で<wbr>いちばん<wbr>動か<wbr>したい<wbr>ことで<wbr>選んでください。<wbr>強み・潜在能力・<wbr>最短切符・季節の<wbr>鑑定など、<wbr>テーマ以外の<wbr>ページは、<wbr>どなたにも<wbr>同じように<wbr>お入れします。</div></details>
+      <details><summary>いつ<wbr>届きますか？</summary><div class="a">お支払いの<wbr>確認後、<wbr>2週間以内に<wbr>メールで<wbr>お届けします。</div></details>
+      <details><summary>吉方<wbr>位は<wbr>入っていますか？</summary><div class="a">入っていません。<wbr>方位は、<wbr>住まいや<wbr>行き先に<wbr>よって<wbr>答えが<wbr>変わる<wbr>ため、<wbr>個別鑑定で<wbr>お受けしています。</div></details>
+      <details><summary>家族の<wbr>分も<wbr>申し込めますか？</summary><div class="a">はい。<wbr>ご家族の<wbr>分も、<wbr>お一人<wbr>9,800円<wbr>（税込）で、<wbr>お一人<wbr>ずつ<wbr>お申込みください。</div></details>
+      <details><summary><jp-nw>申し込んだ<wbr>あと、</jp-nw><jp-nw>キャンセルや<wbr>返金は<wbr>できますか？</jp-nw></summary><div class="a">お一人<wbr>ずつ<wbr>お作りする<wbr>ため、<wbr>お申込み後の<wbr>キャンセル・<wbr>ご返金は<wbr>お受けしておりません。<wbr>中身は、<wbr>この<wbr>ページの<wbr>見本と<wbr>目次で<wbr>ご確認ください。</div></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec bg-blush" id="entry">
+  <span class="watermark wm-tl">With love</span>
+  <div class="in">
+    <div class="split rev">
+      <div class="ph"><img class="fc-round" src="images_v3/closing.jpg" alt="パリの階段に座る目黒せいこ"></div>
+      <div>
+        <p class="script">From Seiko</p>
+        <h2>私の<wbr>最短切符は、<wbr>いちばん苦手な<wbr>ことでした。</h2>
+        <p class="p">そこに<wbr>手を<wbr>伸ばした<wbr>ときから、<wbr>一人で<wbr>走っていた<wbr>ころには<wbr>届かなかった<wbr>ところへ、<wbr>みんなで<wbr>行けるようになりました。</p>
+        <p class="p">あなたにも、<wbr>もう<wbr>強みが<wbr>あります。<wbr>そして、<wbr>取りに<wbr>いく<wbr>ほど<wbr>幸せに<wbr>近づく<wbr>星が<wbr>あります。</p>
+        <p class="core" style="font-size:clamp(20px,5.2vw,26px);text-align:left">それを<wbr>知ったうえで、<wbr>次の<wbr>一年を、<wbr>自分で<wbr>選んでください。</p>
+        <p class="fc-sig" style="margin-top:18px">Seiko Meguro</p>
+        <div class="btn-wrap" style="text-align:left"><a class="btn" href="https://76auto.biz/firstclas/registp/compass2027.htm">私の<wbr> Fortune Compass を<wbr>申し込む</a><p class="btn-note"><jp-nw>9,800円<wbr>（税込）<wbr>｜運の<wbr>流れは、</jp-nw><jp-nw>お届けの<wbr>翌月から<wbr>12か<wbr>月分</jp-nw></p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+  <img src="images_v3/logo.png" alt="First Class BY SEIKO MEGURO">
+  <p><a href="https://unmei.seikomeguro.com/tokushoho.html">特定商取引法に<wbr>基づく<wbr>表記</a>　<a href="mailto:info.firstclass111@gmail.com">お問い<wbr>合わせ</a></p>
+  <p>© Seiko Meguro</p>
+</footer>
+<div class="fc-sticky" id="sticky"><span class="pp">9,800円<wbr>（税込）</span><a class="btn" href="#entry">申し込む</a></div>
+<script>(function(){var s=document.getElementById('sticky'),h=document.querySelector('.fc-hero');addEventListener('scroll',function(){s.classList.toggle('on',scrollY>h.offsetHeight*0.8)},{passive:true})})();</script>
+
+</body>
+</html>
