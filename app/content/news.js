@@ -12,24 +12,14 @@
 'use strict';
 var UR_NEWS = [
   {
-    id: 'nenun2027',
-    start: '2026-11-17',
-    end: '2026-12-20',
-    label: 'SEMINAR',
-    title: '2027年 年運セミナー 受付中',
-    sub: '来年の流れを、一緒に先取りする時間。LINEで「年運」と送ると、ご案内が届きます。',
-    cta: 'LINEで案内を受け取る',
-    url: 'https://lin.ee/swNWCnt'
-  },
-  {
-    id: 'compass2027',
-    start: '2026-11-17',
-    end: '2026-12-31',
-    label: 'NEW · 先行予約',
-    img: 'assets/compass/compass2027_preorder.png',
-    title: 'あなただけの、年間コンパス 2027',
-    sub: 'あなたの生年月日から、2027年の流れを一冊に。手元に置いて、一年じゅう読み返せます。',
-    cta: '先行予約はこちら',
-    url: 'https://76auto.biz/firstclas/registp/compass2027.htm'
+    id: 'fortunecompass',
+    start: '2026-12-15',
+    end: '2027-12-31',
+    label: 'NEW · FORTUNE COMPASS',
+    img: 'assets/compass/fortune_compass_news.jpg',
+    title: '私の強みを、次の選択にどう使おう？',
+    sub: '生年月日から、あなたの強みと幸せの最短切符を読み解く、世界にひとつの一冊。いま迷っていることの選び方と、これからの12か月のロードマップまで。',
+    cta: '私のFortune Compassを見る',
+    url: 'https://unmei.seikomeguro.com/compass/?ref=app'
   }
 ];
