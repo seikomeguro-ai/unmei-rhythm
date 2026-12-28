@@ -16,8 +16,8 @@ var UR_NEWS = [
     start: '2026-12-15',
     end: '2027-12-31',
     label: 'NEW · FORTUNE COMPASS',
-    img: 'assets/compass/fortune_compass_news.jpg?v=20261228b',
-    title: '私の強みを、次の選択にどう使おう？',
+    img: 'assets/compass/fortune_compass_news.jpg?v=20261228c',
+    title: '結婚も、収入も、理想の暮らしも。すべて叶える。',
     sub: '生年月日から、あなたの強みと幸せの最短切符を読み解く、世界にひとつの一冊。いま迷っていることの選び方と、これからの12か月のロードマップまで。',
     cta: '私のFortune Compassを見る',
     url: 'https://unmei.seikomeguro.com/compass/?ref=app'
