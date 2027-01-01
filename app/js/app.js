@@ -798,6 +798,11 @@
     afterRender();
   }
 
+  // ホーム・ブログへのタップは匿名で数える（2027-01-01）
+  document.querySelectorAll('[data-site]').forEach(function (a) {
+    a.addEventListener('click', function () { UR_TRACK.event('site_click_' + a.getAttribute('data-site')); });
+  });
+
   // --- 毎朝ホーム ---
   function renderMorning(diag) {
     var r = diag.results[0];
@@ -807,6 +812,13 @@
     $('m-en').textContent = t.code;
     $('m-jp').textContent = t.title;
     $('m-season').innerHTML = seasonLines(r);
+    // 空もよう（2027-01-01）: 今日を大きく、今月・今年を小さく。明日は出さない（2026-09-02 の決裁のまま）。
+    // 1月1日〜立春の前は、暦の上ではまだ前の年。「今年」と書くと迷うので、立春まで／立春からの2つに分ける
+    var beforeRisshun = +diag.today.dateKey.slice(0, 4) > diag.today.kigakuYear;
+    var wx = UR_WEATHER_UI.html(r.dayZone, beforeRisshun
+      ? [['今月', r.monthZone], ['立春まで', r.yearZone], ['立春から', r.yearZone % 9 + 1]]
+      : [['今月', r.monthZone], ['今年', r.yearZone]]);
+    $('m-weather').innerHTML = wx; $('m-weather').hidden = !wx;
     $('morning-body').innerHTML = dailyCardsHTML(r, diag.today);
     if (typeof UR_NEWS_UI !== 'undefined') UR_NEWS_UI.render($('m-news'), diag.today.dateKey);
     show('view-morning');

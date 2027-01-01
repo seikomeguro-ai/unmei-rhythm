@@ -553,6 +553,34 @@
     font-size:12px;line-height:2;letter-spacing:.04em;color:#6f6357;background:var(--tint);
   }
 
+  /* 空もよう（2027-01-01）: 今日を大きく、今月・今年を小さく。言葉は content/weather.js */
+  .wx{ margin-top:26px;padding:20px 14px 16px;text-align:center;border-radius:18px;
+    background:linear-gradient(180deg,#f3f7fb 0%,#fbf8f6 62%,#fdf6f2 100%);border:1px solid #ece5d6; }
+  .wx-svg{ fill:none;stroke:#b89b5e;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round; }
+  .wx-svg .wx-p{ stroke:#d493a0; }
+  .wx-lab{ font-size:12.5px;letter-spacing:.18em;color:#6f6357; }
+  .wx-main .wx-svg{ width:92px;height:92px;display:block;margin:6px auto 0; }
+  .wx-name{ margin-top:2px;font-family:var(--mincho);font-size:22px;font-weight:600;letter-spacing:.12em;color:var(--navy); }
+  .wx-line{ margin-top:10px;font-size:14px;line-height:1.95;letter-spacing:.03em;color:#5f5546; }
+  .wx-line span{ display:block; }
+  .wx-row{ display:flex;margin-top:16px;padding-top:14px;border-top:1px solid var(--gold-line); }
+  .wx-cell{ flex:1;min-width:0; }
+  .wx-cell + .wx-cell{ border-left:1px solid var(--gold-line); }
+  .wx-when{ font-size:12px;letter-spacing:.14em;color:#6f6357; }
+  .wx-cell .wx-svg{ width:42px;height:42px;display:block;margin:4px auto 2px; }
+  .wx-short{ font-family:var(--mincho);font-size:13.5px;letter-spacing:.06em;color:var(--navy); }
+
+  /* ブログへの入口（2027-01-01）: 画面の上と下。飛び先は seikomeguro.com/blog/ */
+  .app{ position:relative; }
+  .topnav{ position:absolute;z-index:5;top:12px;right:14px;display:flex;gap:8px; }
+  .topnav a{ padding:8px 15px;border-radius:99px;background:rgba(255,255,255,.88);border:1px solid var(--gold-line);
+    font-size:12.5px;letter-spacing:.08em;color:var(--navy);text-decoration:none; }
+  .sitenav{ margin:44px 30px 0;padding-top:26px;border-top:1px solid var(--gold-line);text-align:center; }
+  .sitenav p{ font-family:var(--mincho);font-size:15px;letter-spacing:.06em;line-height:1.9;color:var(--navy); }
+  .sitenav a{ display:block;max-width:300px;margin:12px auto 0;padding:13px 16px;border-radius:99px;border:1px solid var(--navy);
+    font-size:14.5px;letter-spacing:.06em;color:var(--navy);text-decoration:none; }
+  .sitenav a.main{ background:var(--navy);color:#fff; }
+
   /* お知らせ枠（2026-11-17）: content/news.js の中身を毎朝ホームに出す */
   .news{ margin:24px 0 4px; }
   .news-item{ position:relative;margin-top:14px;border-radius:16px;overflow:hidden;
@@ -595,6 +623,9 @@
 </head>
 <body>
   <div class="app">
+    <nav class="topnav" aria-label="目黒せいこのサイト">
+      <a href="https://seikomeguro.com/blog/?ref=app" target="_blank" rel="noopener" data-site="blog">ブログ</a>
+    </nav>
 
     <!-- ようこそ -->
     <div class="view" id="view-welcome">
@@ -709,6 +740,7 @@
           <div class="season" id="m-season"></div>
         </div>
         <div class="news" id="m-news" hidden></div>
+        <div class="wx" id="m-weather" hidden></div>
         <div class="rule"></div>
         <div id="morning-body"></div>
         <div class="linkline" style="margin-top:30px;"><a href="#" id="link-to-result">あなたのカードを見返す</a></div>
@@ -718,6 +750,11 @@
         <div class="acct" id="acct-panel" hidden></div>
         <div class="foot">UNMEI RHYTHM</div>
       </div>
+    </div>
+
+    <div class="sitenav">
+      <p>運や暦のこと、暮らしのこと。<br>ブログにも書いています。</p>
+      <a class="main" href="https://seikomeguro.com/blog/?ref=app" target="_blank" rel="noopener" data-site="blog">ブログを読む</a>
     </div>
 
   </div>
@@ -748,6 +785,8 @@
   <script src="js/color.js?v=20260922a"></script>
   <script src="content/news.js?v=20261228c"></script>
   <script src="js/news.js?v=20261118b"></script>
-  <script src="js/app.js?v=20261205a"></script>
+  <script src="content/weather.js?v=20270101a"></script>
+  <script src="js/weather.js?v=20270101a"></script>
+  <script src="js/app.js?v=20270101a"></script>
 </body>
 </html>
